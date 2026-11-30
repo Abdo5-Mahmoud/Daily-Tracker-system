@@ -773,6 +773,33 @@ OFF-PEAK EXECUTION (Early Morning Dead Hours ~5-7 AM or Pre/Post-Gym — Protect
 
 ---
 
+### 🗓️ الفترة: السبت 2026-11-28 إلى الاثنين 2026-11-30 (إعادة ضبط الحملة التلقائية ومعايرة اليدوية وطلب المراجعة)
+
+- **العمليات المنفذة والتحليل الرقمي**:
+  - ✅ إرسال طلب التقييم الرسمي للطلب الأول لدمياط في أول يوم استحقاق بعد التسليم الفعلي
+  - ✅ إعادة موازنة الحملة التلقائية بتقليل المطابقة المقاربة وتوجيه الميزانية إلى المطابقة غير المحددة وباقي البحث مع ضبط قمة الصفحة عند تمانين في المية
+  - ✅ كشف سبب صفر الظهور في الحملة اليدوية بأن أغلب العطاءات كانت تحت الحد الأدنى للمزاد مع غياب صيغ الجمع
+  - ✅ توسيع الكلمات التامة في الحملة اليدوية من تلتاشر إلى تمانتاشر كلمة ومعايرة الأسعار داخل النطاق المقترح
+
+- **حالة الأرقام وديون التنفيذ المرحّلة**:
+
+```text
+2026-11-30 Snapshot & Open Debt:
+- HeroAuto Lifetime (11:46 AM Nov 30): 2,845 Impr | 13 Clicks | 18.18 EGP | 0.46% CTR | 1.40 avg CPC
+  * Close-match = 1.40 EGP | Loose-match = 1.50 EGP | ToS = 80% | Rest = 25% | PP = 0%
+  * Search Terms (up to Nov 29 = 16.43 EGP): vase 6.49, Arabic general 4.07, Arabic plural vase+rose 3.57, table decor 1.15, long-tail 1.15
+- ManualExact Calibrated (12:53 PM Nov 30): 18 Exact keywords (1.50 - 2.10 EGP, added table decor & plural winners; dropped MSA generic).
+
+Open Task Debt (Verify Next):
+1. [10 SEC FIX] Raise remaining 1.50 EGP under-floor row -> 1.70 EGP, then hold 24h before adding Phrase tests.
+2. [MISSING PROOF] Verify ManualExact -> Ads tab (enable all 3 Child SKUs) + inspect "1 Active Rule" tooltip/tab.
+3. [COUPON UPGRADE] Create new 10% (233.10 EGP / 61.40 net) or 12% (227.92 EGP / 57.14 net) coupon FIRST -> deactivate weak 5% coupon (0 clips).
+4. [REVIEW #2] Trigger Request a Review on Order #408-1823755-1428326 (Nov 25) as soon as Day +5 opens (Nov 30 / Dec 1) + resolve "Invoice Missing".
+5. [MEDIA & PARENT] Clean var3 hero_white_isolated.jpg (#FFFFFF) via Photoroom + off-peak Color Parent rebuild.
+```
+
+---
+
 ## 📊 لوحة حالة المشاريع (Projects Health)
 
 | المشروع | الـ Stack | الحالة الحالية | الخطوة التالية |
