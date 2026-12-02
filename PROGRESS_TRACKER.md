@@ -803,6 +803,35 @@ Open Task Debt (Verify Next):
 
 ---
 
+### 🗓️ اليوم: الأربعاء 2026-12-02 (تقييم الـ 48 ساعة: صحوة الحملة اليدوية وصعود باقي البحث وكوبون 12%)
+
+- **التحليل والقرارات التنفيذية**:
+  - ✅ التحقق من ارتفاع ظهور باقي البحث ومعدل النقر في الحملة التلقائية بعد توجيه الميزانية للمطابقة غير المحددة
+  - ✅ تسجيل أول ظهور فعلي للحملة اليدوية بمجموع واحد وخمسين مرة ظهور بعد ضبط الأسعار والمنتجات التلاتة
+  - ✅ التأكد من سبب القاعدة المجدولة بإنها زيادة واحد في المية آمنة فقط ولا تعطل العرض
+  - ✅ تجهيز قسيمة خصم جديدة بنسبة اتناشر في المية لكسر حاجز السعر وتنشيط المبيعات
+  - ✅ مطابقة جرد المخزون بتأكيد وجود وحدتين في تحويل المستودعات منذ الاستلام
+
+- **لقطة البيانات والديون المرحلة**:
+
+```text
+2026-12-02 Snapshot & Open Debt:
+- HeroAuto Lifetime (01:15 PM Dec 02): 3,314 Impr | 19 Clicks | 28.14 EGP | 0.57% CTR | 1.48 avg CPC
+  * Loose-match (1.50 EGP) = 1,036 Impr | 17.38 EGP (100% of Search spend: Rest CTR 0.81%, +5 new clicks!)
+  * Close-match (1.40 EGP) = 2,278 Impr | 10.76 EGP (100% of Product-Page spend: 8 clicks, +1.37 EGP new)
+- ManualExact (01:36 PM Dec 02): 51 Impr total (12 Rest of Search @ +15%, 39 Product Pages @ 0%) -> 0 clicks so far.
+- FBA Stock Check (Dec 02): 15 buyable (6 Diamond, 5 Bubble, 4 Fluted) + 2 shipped + 2 FC Transfer = 19 total.
+- Coupon v3 Pending Submit/Live: 12% off (227.92 EGP effective | ~57.14 EGP net), Dec 2 - Jan 1, 300 EGP cap.
+
+Open Task Debt (Priority Next):
+1. [CRITICAL] HeroAuto -> Search Terms filtered to Dec 02 (or Export CSV) to inspect the missing 11.71 EGP spend (6 clicks since Nov 29) & negate any waste.
+2. [COUPON SWAP] Confirm 12% coupon submitted & deactivate 5% coupon ONLY once 12% status reads Running.
+3. [REVIEW #2] Trigger "Request a Review" on Order #408-1823755-1428326 (Nov 25 -> inside 5-30d window).
+4. [MEDIA & PARENT] Clean var3 Photoroom (#FFFFFF) + off-peak Color Parent rebuild + verify ManualExact ToS lowered from 100% -> 25% if still unverified!
+```
+
+---
+
 ## 📊 لوحة حالة المشاريع (Projects Health)
 
 | المشروع | الـ Stack | الحالة الحالية | الخطوة التالية |
