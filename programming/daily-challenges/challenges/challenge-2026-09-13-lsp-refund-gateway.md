@@ -2,8 +2,8 @@
 
 > **Date**: 2026-09-13  
 > **Topic**: Liskov Substitution Principle (LSP), Behavioral Subtyping, and Contract Integrity  
-> **Target Solution File**: `engineering-learning/daily-challenges/solutions/solution-2026-09-13-lsp-refund-gateway.ts`  
-> **Target Quiz File**: `engineering-learning/daily-challenges/grilling-quizzes/quiz-2026-09-13-lsp-refund-gateway.md`
+> **Target Solution File**: `programming/daily-challenges/solutions/solution-2026-09-13-lsp-refund-gateway.ts`  
+> **Target Quiz File**: `programming/daily-challenges/grilling-quizzes/quiz-2026-09-13-lsp-refund-gateway.md`
 
 ---
 

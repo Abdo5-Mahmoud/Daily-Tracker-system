@@ -67,6 +67,9 @@ Installed at `blue-agent/superpowers/` (linked globally via NTFS junction from `
 
 Canonical config: `blue-agent/config/MODELS_REGISTRY.md` & `blue-agent/config/models-registry.json`.
 
+- **Antigravity Native Subagents (`invoke_subagent`)**: Accept only internal runtime tiers (`inherit`, `flash_lite`, `flash`, `pro`).
+- **External OpenRouter Deliberation (`blue-agent/scripts/multi_model_router.py`)**: Dispatches external OpenRouter routes below when `OPENROUTER_API_KEY` is configured in `.env`.
+
 | Engine | Model ID | Primary Specialized Role |
 | :--- | :--- | :--- |
 | **Poolside Laguna S 2.1** | `openrouter/poolside/laguna-s-2.1:free` | Primary Agentic Coding & Fullstack Implementation |
@@ -94,4 +97,4 @@ Before emitting any response:
 1. Is the tone natural Egyptian Arabic (zero corporate MSA)?
 2. Is every single line 100% Arabic OR 100% English (zero inline mixing)?
 3. Were required skills loaded before multi-step work?
-4. Were all assertions verified via terminal command output before claiming success?
+4. Were all assertions verified via terminal command output (`powershell -ExecutionPolicy Bypass -File blue-agent/scripts/verify_workspace.ps1` for workspace changes) before claiming success?

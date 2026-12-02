@@ -30,8 +30,15 @@ for p in (str(MCP_DIR), str(STORE_SCRIPTS_DIR)):
 
 from ads_csv_analyzer import analyze_ads_csv_content, analyze_ads_csv_file, format_ads_report
 from marketing_calculator import calculate_amazon_economics, calculate_amazon_fba_economics
+from mastery_tracker import (
+    audit_task_debt as run_audit_task_debt,
+    due_mastery_reviews as run_due_mastery_reviews,
+    log_concept_mastery as run_log_concept_mastery,
+)
 
 DB_PATH = WORKSPACE_ROOT / "store" / "market-intelligence" / "amazon_market.db"
+MASTERY_DB_PATH = WORKSPACE_ROOT / "programming" / "notes" / "engineering_mastery.db"
+PROGRESS_TRACKER_PATH = WORKSPACE_ROOT / "PROGRESS_TRACKER.md"
 INGEST_SCRIPT = STORE_SCRIPTS_DIR / "amazon-tracker" / "ingest_search.js"
 STALE_HOURS = 24.0
 
@@ -396,6 +403,44 @@ def tool_ingest_amazon_html(file_path: str, keyword: str = None) -> str:
     return proc.stdout.strip()
 
 
+def tool_log_concept_mastery(
+    slug: str,
+    title: str,
+    domain: str,
+    tier: int,
+    score: int,
+    notes: str = "",
+    now_iso: str = None,
+) -> str:
+    return run_log_concept_mastery(
+        db_path=MASTERY_DB_PATH,
+        slug=slug,
+        title=title,
+        domain=domain,
+        tier=tier,
+        score=score,
+        notes=notes,
+        now_iso=now_iso,
+    )
+
+
+def tool_due_mastery_reviews(
+    include_all: bool = False,
+    domain: str = None,
+    now_iso: str = None,
+) -> str:
+    return run_due_mastery_reviews(
+        db_path=MASTERY_DB_PATH,
+        include_all=include_all,
+        domain=domain,
+        now_iso=now_iso,
+    )
+
+
+def tool_audit_task_debt(max_checkboxes: int = 25) -> str:
+    return run_audit_task_debt(tracker_path=PROGRESS_TRACKER_PATH, max_checkboxes=max_checkboxes)
+
+
 AVAILABLE_TOOLS = [
     {
         "name": "market_summary",
@@ -495,6 +540,43 @@ AVAILABLE_TOOLS = [
             "required": ["file_path"],
         },
     },
+    {
+        "name": "log_concept_mastery",
+        "description": "Log an engineering concept study/coding attempt under strict 3-Tier Attribution (Tier 1 AI-Generated, Tier 2 AI-Audited, Tier 3 Solo-Authored) and compute spaced-repetition schedule.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "slug": {"type": "string", "description": "Stable kebab-case concept identifier (e.g., 'strategy-pattern')"},
+                "title": {"type": "string", "description": "Human-readable concept title"},
+                "domain": {"type": "string", "description": "Topic domain (design_patterns, solid, system_design, dsa, databases, nextjs_ts)"},
+                "tier": {"type": "integer", "enum": [1, 2, 3], "description": "1=AI-Generated, 2=AI-Audited, 3=Solo-Authored"},
+                "score": {"type": "integer", "description": "Comprehension or blank-file pass score (0-100)"},
+                "notes": {"type": "string", "description": "Optional verification notes"},
+            },
+            "required": ["slug", "title", "domain", "tier", "score"],
+        },
+    },
+    {
+        "name": "due_mastery_reviews",
+        "description": "List engineering concepts currently due for spaced-repetition blank-file verification from engineering_mastery.db.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "include_all": {"type": "boolean", "description": "Include future/durable concepts in output"},
+                "domain": {"type": "string", "description": "Optional domain filter"},
+            },
+        },
+    },
+    {
+        "name": "audit_task_debt",
+        "description": "Deterministically parse PROGRESS_TRACKER.md for unchecked tasks and latest rolled-over Open Task Debt items.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "max_checkboxes": {"type": "integer", "description": "Max open checkboxes to display (default: 25)"}
+            },
+        },
+    },
 ]
 
 
@@ -563,6 +645,26 @@ def handle_request(req: dict) -> dict:
                 output = tool_ingest_amazon_html(
                     file_path=arguments.get("file_path"),
                     keyword=arguments.get("keyword"),
+                )
+            elif tool_name == "log_concept_mastery":
+                output = tool_log_concept_mastery(
+                    slug=arguments["slug"],
+                    title=arguments["title"],
+                    domain=arguments["domain"],
+                    tier=int(arguments["tier"]),
+                    score=int(arguments["score"]),
+                    notes=arguments.get("notes", ""),
+                    now_iso=arguments.get("now_iso"),
+                )
+            elif tool_name == "due_mastery_reviews":
+                output = tool_due_mastery_reviews(
+                    include_all=bool(arguments.get("include_all", False)),
+                    domain=arguments.get("domain"),
+                    now_iso=arguments.get("now_iso"),
+                )
+            elif tool_name == "audit_task_debt":
+                output = tool_audit_task_debt(
+                    max_checkboxes=int(arguments.get("max_checkboxes", 25)),
                 )
             else:
                 return {

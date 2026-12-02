@@ -2,8 +2,8 @@
 
 > **Date**: 2026-09-11  
 > **Topic**: Open/Closed Principle (OCP) & Extensible Strategy Registry (Open for Extension, Closed for Modification)  
-> **Target Solution File**: `engineering-learning/daily-challenges/solutions/solution-2026-09-11-ocp-payment-gateway.ts`  
-> **Target Quiz File**: `engineering-learning/daily-challenges/grilling-quizzes/quiz-2026-09-11-ocp-payment-gateway.md`
+> **Target Solution File**: `programming/daily-challenges/solutions/solution-2026-09-11-ocp-payment-gateway.ts`  
+> **Target Quiz File**: `programming/daily-challenges/grilling-quizzes/quiz-2026-09-11-ocp-payment-gateway.md`
 
 ---
 

@@ -75,8 +75,8 @@ def remove_background(input_path, output_path, mode="white", is_test=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="E-Commerce AI Background Removal")
-    parser.add_argument("--input", default="local-business-store/product-images/sample_vase.jpg", help="Input image path")
-    parser.add_argument("--output", default="local-business-store/product-images/sample_vase_amazon.jpg", help="Output image path")
+    parser.add_argument("--input", default="store/store-marketing/basic/sample_vase.jpg", help="Input image path")
+    parser.add_argument("--output", default="store/store-marketing/edited/sample_vase_amazon.jpg", help="Output image path")
     parser.add_argument("--mode", choices=["white", "transparent"], default="white", help="Output mode")
     parser.add_argument("--test", action="store_true", help="Run validation test")
     args = parser.parse_args()

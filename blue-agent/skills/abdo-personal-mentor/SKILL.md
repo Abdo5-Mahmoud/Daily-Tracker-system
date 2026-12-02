@@ -57,7 +57,8 @@ Never introduce ORMs (`Prisma`, `Mongoose`) as black boxes. Progress strictly th
 
 ## 4. Multi-Agent Deliberation & Model Routing (Hybrid v2.1)
 
-Canonical configuration lives in `blue-agent/config/models-registry.json` and `blue-agent/config/MODELS_REGISTRY.md`:
+Canonical configuration lives in `blue-agent/config/models-registry.json` and `blue-agent/config/MODELS_REGISTRY.md`.
+Use `invoke_subagent` native tiers (`inherit`, `flash_lite`, `flash`, `pro`) inside Antigravity, and `blue-agent/scripts/multi_model_router.py` for external OpenRouter calls when `OPENROUTER_API_KEY` is configured:
 
 | Role | Primary Model | Fallback / Secondary |
 | :--- | :--- | :--- |

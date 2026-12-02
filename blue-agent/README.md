@@ -21,8 +21,8 @@ blue-agent/
 │   └── notion/                        # Official @notionhq/notion-mcp-server wrapper (.env-backed)
 ├── superpowers/                       # obra/superpowers v7.0.2 (NTFS junction target)
 ├── mcp/
-│   └── workspace-tools/               # Local Python MCP server (9 tools) + CSV analyzer + tests
-└── scripts/                           # Formatting audit, DAG generator, mental model, lifecycle monitor
+│   └── workspace-tools/               # Local Python MCP server (12 tools: market, FBA, mastery, task debt) + tests
+└── scripts/                           # Verification gate, git hooks, multi-model router, formatting audit, DAG & lifecycle
 ```
 
 ---
@@ -30,7 +30,8 @@ blue-agent/
 ## Verification
 
 ```powershell
-python blue-agent/mcp/workspace-tools/test_mcp_server.py
-powershell -ExecutionPolicy Bypass -File blue-agent/scripts/tests/test_manage_task_lifecycle.ps1
-node blue-agent/scripts/audit_text_formatting.js programming
+powershell -ExecutionPolicy Bypass -File blue-agent/scripts/verify_workspace.ps1
+powershell -ExecutionPolicy Bypass -File blue-agent/scripts/install_hooks.ps1
+python blue-agent/scripts/multi_model_router.py --status
+node blue-agent/scripts/audit_text_formatting.js --staged
 ```

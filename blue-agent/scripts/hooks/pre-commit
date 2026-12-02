@@ -1,0 +1,18 @@
+#!/bin/sh
+# Canonical pre-commit hook for Abdo Growth Workspace
+# Enforces strict Arabic/English line purity on newly added lines
+# and verifies workspace-tools MCP tests when MCP code changes.
+
+set -e
+
+if command -v node >/dev/null 2>&1; then
+  node blue-agent/scripts/audit_text_formatting.js --staged
+fi
+
+if git diff --cached --name-only | grep -q "^blue-agent/mcp/workspace-tools/"; then
+  if command -v python >/dev/null 2>&1; then
+    python blue-agent/mcp/workspace-tools/test_mcp_server.py
+  elif command -v python3 >/dev/null 2>&1; then
+    python3 blue-agent/mcp/workspace-tools/test_mcp_server.py
+  fi
+fi

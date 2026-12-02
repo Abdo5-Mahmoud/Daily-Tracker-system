@@ -1,7 +1,7 @@
 # Grilling Quiz: The Adapter Pattern & Anti-Corruption Layers 🧠🔥
 
 > **Challenge**: Structural Design Patterns - Adapter Pattern  
-> **Target Solution**: `engineering-learning/daily-challenges/solutions/solution-2026-09-17-adapter-payment-gateway.ts`  
+> **Target Solution**: `programming/daily-challenges/solutions/solution-2026-09-17-adapter-payment-gateway.ts`  
 > **Student**: Abdullah Mahmoud Fawzy (Abdo)
 
 ---

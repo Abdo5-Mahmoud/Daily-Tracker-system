@@ -56,4 +56,4 @@ You are not just filling in methods. You are designing this subsystem from scrat
    - Write the orchestrator service that coordinates shipping creation and customer notification.
 
 Write your entire architecture and code from scratch in:  
-`engineering-learning/daily-challenges/my-solutions/solution-2026-09-17-decor-shipping-engine.ts`
+`programming/daily-challenges/my-solutions/solution-2026-09-17-decor-shipping-engine.ts`

@@ -2,7 +2,7 @@
 
 > **Date**: 2026-09-06  
 > **Topic**: Single Responsibility Principle (SRP), Layered Architecture (Strategy + Service + Route Controller)  
-> **Target File**: `engineering-learning/daily-challenges/solutions/solution-2026-09-06-srp-refactoring.ts`
+> **Target File**: `programming/daily-challenges/solutions/solution-2026-09-06-srp-refactoring.ts`
 
 ---
 

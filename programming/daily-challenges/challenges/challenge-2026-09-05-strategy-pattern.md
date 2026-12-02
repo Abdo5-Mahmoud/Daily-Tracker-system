@@ -2,7 +2,7 @@
 
 > **Date**: 2026-09-05  
 > **Topic**: Strategy Pattern & Factory Pattern (Decoupling AI Providers)  
-> **Target File**: `engineering-learning/daily-challenges/solutions/solution-2026-09-05-strategy-pattern.ts`
+> **Target File**: `programming/daily-challenges/solutions/solution-2026-09-05-strategy-pattern.ts`
 
 ---
 

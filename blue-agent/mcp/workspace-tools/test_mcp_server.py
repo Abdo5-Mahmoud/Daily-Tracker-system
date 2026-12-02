@@ -53,7 +53,7 @@ def test_mcp_server():
         assert init_res["result"]["serverInfo"]["version"] == "2.0.0"
         print("    [OK] Handshake verified: workspace-tools v2.0.0")
 
-        print("[*] 2. Testing 'tools/list' (9 tools)...")
+        print("[*] 2. Testing 'tools/list' (12 tools)...")
         list_res = send_and_receive({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})
         tool_names = [t["name"] for t in list_res["result"]["tools"]]
         expected_tools = {
@@ -66,6 +66,9 @@ def test_mcp_server():
             "page_one_radar_log",
             "analyze_ads_csv",
             "ingest_amazon_html",
+            "log_concept_mastery",
+            "due_mastery_reviews",
+            "audit_task_debt",
         }
         assert expected_tools.issubset(set(tool_names)), f"Missing tools: {expected_tools - set(tool_names)}"
         print(f"    [OK] Registered {len(tool_names)} tools cleanly")
@@ -192,7 +195,75 @@ def test_mcp_server():
             assert "Blocked HTML / CAPTCHA" in ingest_text
         print("    [OK] HTML ingestion CAPTCHA guard verified")
 
-        print("[+] ALL MCP SERVER TESTS PASSED (8/8)!")
+        print("[*] 9. Testing spaced-repetition mastery progression (3-Tier gate)...")
+        orig_mastery_db = mcp_mod.MASTERY_DB_PATH
+        with tempfile.TemporaryDirectory() as tmp:
+            mcp_mod.MASTERY_DB_PATH = Path(tmp) / "test_mastery.db"
+            try:
+                t1_out = mcp_mod.tool_log_concept_mastery(
+                    slug="lru-cache",
+                    title="O(1) LRU Cache",
+                    domain="dsa",
+                    tier=2,
+                    score=95,
+                    now_iso="2026-12-01T10:00:00Z",
+                )
+                assert "working_memory (Solo Streak: 0)" in t1_out
+                assert "Tier < 3 cannot advance past working_memory" in t1_out
+
+                due_day1 = mcp_mod.tool_due_mastery_reviews(now_iso="2026-12-02T11:00:00Z")
+                assert "[DUE NOW] lru-cache" in due_day1
+
+                r1 = mcp_mod.tool_log_concept_mastery(
+                    slug="lru-cache",
+                    title="O(1) LRU Cache",
+                    domain="dsa",
+                    tier=3,
+                    score=85,
+                    now_iso="2026-12-02T11:00:00Z",
+                )
+                assert "scheduled_review (Solo Streak: 1)" in r1
+
+                r2 = mcp_mod.tool_log_concept_mastery(
+                    slug="lru-cache",
+                    title="O(1) LRU Cache",
+                    domain="dsa",
+                    tier=3,
+                    score=90,
+                    now_iso="2026-12-03T11:00:00Z",
+                )
+                assert "scheduled_review (Solo Streak: 2)" in r2
+
+                r3 = mcp_mod.tool_log_concept_mastery(
+                    slug="lru-cache",
+                    title="O(1) LRU Cache",
+                    domain="dsa",
+                    tier=3,
+                    score=92,
+                    now_iso="2026-12-06T11:00:00Z",
+                )
+                assert "durable_mastery (Solo Streak: 3)" in r3
+
+                due_after = mcp_mod.tool_due_mastery_reviews(now_iso="2026-12-30T11:00:00Z")
+                assert "durable_mastery: 1" in due_after
+                assert "No concepts due" in due_after
+            finally:
+                mcp_mod.MASTERY_DB_PATH = orig_mastery_db
+        print("    [OK] 3-Tier spaced-repetition progression verified")
+
+        print("[*] 10. Testing 'audit_task_debt' via JSON-RPC...")
+        debt_res = send_and_receive({
+            "jsonrpc": "2.0",
+            "id": 9,
+            "method": "tools/call",
+            "params": {"name": "audit_task_debt", "arguments": {"max_checkboxes": 10}},
+        })
+        debt_text = debt_res["result"]["content"][0]["text"]
+        assert "TASK DEBT & TRACKER AUDIT" in debt_text
+        assert "Latest Rolled-Over Debt Block" in debt_text
+        print("    [OK] Task Debt auditor verified")
+
+        print("[+] ALL MCP SERVER TESTS PASSED (10/10)!")
         return True
     finally:
         proc.terminate()

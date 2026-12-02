@@ -1,7 +1,7 @@
 # Evening Mental Challenge: Class Design & Naming Intuition 🧠✨
 
 > **Date**: 2026-09-10 (Evening Shop Block)  
-> **Target File**: `engineering-learning/daily-challenges/solutions/solution-evening-class-design-intuition.ts`  
+> **Target File**: `programming/daily-challenges/solutions/solution-evening-class-design-intuition.ts`  
 > **Goal**: Build mental intuition for decomposing features into classes, naming them cleanly, and setting contracts before writing code.
 
 ---

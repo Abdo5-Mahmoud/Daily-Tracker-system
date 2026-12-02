@@ -2,6 +2,10 @@
 
 This registry orchestrates the LLM compute engines configured for Abdo's engineering growth workspace, routing tasks based on cost efficiency, rate limits, latency, and context window size across all free tiers.
 
+> **Runtime Execution Truth**:
+> - Inside Antigravity (`invoke_subagent`), subagents accept native runtime tiers only (`inherit`, `flash_lite`, `flash`, `pro`).
+> - External `openrouter/*` routes are dispatched via `python blue-agent/scripts/multi_model_router.py --role <role> --prompt "..."` whenever `OPENROUTER_API_KEY` is set in `.env`. Non-OpenRouter external IDs (`opencode/*`, `mistral/*`, `groq/*`) apply only when running inside an external OpenCode/provider CLI harness.
+
 ---
 
 ## 1. Active Configured Free Engines (Hybrid Routing Matrix v2.1)

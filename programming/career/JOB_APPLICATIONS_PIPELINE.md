@@ -44,5 +44,5 @@ https://devfolio-ai.vercel.app
 ```
 - إرفاق ملف السيرة الذاتية من صفحة واحدة حصرية:
 ```text
-engineering-learning/targeted-cvs/Abdullah_Mahmoud_Fawzy_CV.pdf
+programming/career/targeted-cvs/Abdullah_Mahmoud_Fawzy_FullStack.pdf
 ```

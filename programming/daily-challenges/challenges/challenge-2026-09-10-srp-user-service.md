@@ -2,8 +2,8 @@
 
 > **Date**: 2026-09-10  
 > **Topic**: Single Responsibility Principle (SRP) & Clean Layered Architecture (Controller ➔ Service ➔ Repository ➔ Notification)  
-> **Target Solution File**: `engineering-learning/daily-challenges/solutions/solution-2026-09-10-srp-user-service.ts`  
-> **Target Quiz File**: `engineering-learning/daily-challenges/grilling-quizzes/quiz-2026-09-10-srp-user-service.md`
+> **Target Solution File**: `programming/daily-challenges/solutions/solution-2026-09-10-srp-user-service.ts`  
+> **Target Quiz File**: `programming/daily-challenges/grilling-quizzes/quiz-2026-09-10-srp-user-service.md`
 
 ---
 
