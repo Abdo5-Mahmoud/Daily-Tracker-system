@@ -22,29 +22,29 @@ Obsidian Bidirectional Knowledge Mesh & Cross-Domain Bridges
 ### 1. جسر التجارة والهندسة
 يربط بيانات المتجر بالتحليل الرياضي وأدوات الاستعلام البرمجية:
 - قاعدة بيانات رصد السوق:
-[local-business-store/market-intelligence/amazon_market.db](file:///C:/Users/A5/Desktop/growth-workspace-withAI/local-business-store/market-intelligence/amazon_market.db)
+[store/market-intelligence/amazon_market.db](file:///C:/Users/A5/Desktop/growth-workspace-withAI/store/market-intelligence/amazon_market.db)
 - أداة الاستعلام السريع:
-[scripts/amazon-tracker/db_quick_query.py](file:///C:/Users/A5/Desktop/growth-workspace-withAI/scripts/amazon-tracker/db_quick_query.py)
+[store/scripts/amazon-tracker/db_quick_query.py](file:///C:/Users/A5/Desktop/growth-workspace-withAI/store/scripts/amazon-tracker/db_quick_query.py)
 - كتيب الخوارزميات وهياكل البيانات:
-[engineering-learning/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/engineering-learning/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md)
+[programming/handbooks/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/programming/handbooks/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md)
 
 ### 2. جسر الهندسة والتوظيف
 يربط المشاريع البرمجية الحقيقية بالسير الذاتية وفرص الدخل المباشرة:
 - مشروع ديفوليو البرمجي المنشور:
-[engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
+[programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
 - السير الذاتية الموجهة للشركات:
-[engineering-learning/targeted-cvs/README.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/engineering-learning/targeted-cvs/README.md)
+[programming/career/targeted-cvs/README.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/programming/career/targeted-cvs/README.md)
 - مسار تتبع التقديمات الوظيفية:
-[engineering-learning/JOB_APPLICATIONS_PIPELINE.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/engineering-learning/JOB_APPLICATIONS_PIPELINE.md)
+[programming/career/JOB_APPLICATIONS_PIPELINE.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/programming/career/JOB_APPLICATIONS_PIPELINE.md)
 
 ### 3. جسر الإنجليزية والمقابلات المهنية
 يربط التحدث اليومي بجاهزية المقابلات التقنية وبناء الحضور الرقمي:
 - سجل ترقية الصياغة الإنجليزية:
-[engineering-learning/ENGLISH_MASTERY_LOG.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/engineering-learning/ENGLISH_MASTERY_LOG.md)
+[programming/english/ENGLISH_MASTERY_LOG.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/programming/english/ENGLISH_MASTERY_LOG.md)
 - خطة تسريع المسار المهني:
-[engineering-learning/CAREER_ACCELERATION_PLAN.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/engineering-learning/CAREER_ACCELERATION_PLAN.md)
+[programming/career/CAREER_ACCELERATION_PLAN.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/programming/career/CAREER_ACCELERATION_PLAN.md)
 - دليل صناعة المحتوى على لينكد إن:
-[engineering-learning/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/engineering-learning/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md)
+[programming/career/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/programming/career/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md)
 
 ### 4. جسر الأتمتة الشاملة والوكلاء
 العمود الفقري الحاكم الذي يراقب ديون المهام ويوجه خطط العمل في كافة المسارات:
@@ -53,7 +53,7 @@ Obsidian Bidirectional Knowledge Mesh & Cross-Domain Bridges
 - دستور التوجيهات وقواعد العمل:
 [AGENTS.md](file:///C:/Users/A5/Desktop/growth-workspace-withAI/AGENTS.md)
 - محرك مسارات التبعيات للوكلاء:
-[scripts/generate_subagent_dag.js](file:///C:/Users/A5/Desktop/growth-workspace-withAI/scripts/generate_subagent_dag.js)
+[blue-agent/scripts/generate_subagent_dag.js](file:///C:/Users/A5/Desktop/growth-workspace-withAI/blue-agent/scripts/generate_subagent_dag.js)
 
 ---
 
@@ -61,11 +61,11 @@ Obsidian Bidirectional Knowledge Mesh & Cross-Domain Bridges
 
 ### 1. هندسة الواجهات ومساعد ديفوليو
 - المهارة الموجهة:
-  [.agents/skills/abdo-personal-mentor/SKILL.md](.agents/skills/abdo-personal-mentor/SKILL.md)
+  [blue-agent/skills/abdo-personal-mentor/SKILL.md](blue-agent/skills/abdo-personal-mentor/SKILL.md)
 - الملفات المرتبطة:
-  [engineering-learning/DESIGN_PATTERNS_MASTER_HANDBOOK.md](engineering-learning/DESIGN_PATTERNS_MASTER_HANDBOOK.md)
-  [engineering-learning/LEARNING_NOTES.md](engineering-learning/LEARNING_NOTES.md)
-  [engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
+  [programming/handbooks/DESIGN_PATTERNS_MASTER_HANDBOOK.md](programming/handbooks/DESIGN_PATTERNS_MASTER_HANDBOOK.md)
+  [programming/notes/LEARNING_NOTES.md](programming/notes/LEARNING_NOTES.md)
+  [programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
   [PROGRESS_TRACKER.md](PROGRESS_TRACKER.md)
 - روابط المشروع على الويب وجيت هاب:
   [https://devfolio-ai.vercel.app](https://devfolio-ai.vercel.app)
@@ -77,11 +77,11 @@ Status: Live in Production (38/38 Tests Passing)
 
 ### 2. إتقان الإنجليزية وجاهزية المقابلات
 - المهارة الموجهة:
-  [.agents/skills/abdo-personal-mentor/SKILL.md](.agents/skills/abdo-personal-mentor/SKILL.md)
+  [blue-agent/skills/abdo-personal-mentor/SKILL.md](blue-agent/skills/abdo-personal-mentor/SKILL.md)
 - الملفات المرتبطة:
-  [engineering-learning/ENGLISH_MASTERY_LOG.md](engineering-learning/ENGLISH_MASTERY_LOG.md)
-  [engineering-learning/CAREER_ACCELERATION_PLAN.md](engineering-learning/CAREER_ACCELERATION_PLAN.md)
-  [engineering-learning/english-mastery/phrase-templates.md](engineering-learning/english-mastery/phrase-templates.md)
+  [programming/english/ENGLISH_MASTERY_LOG.md](programming/english/ENGLISH_MASTERY_LOG.md)
+  [programming/career/CAREER_ACCELERATION_PLAN.md](programming/career/CAREER_ACCELERATION_PLAN.md)
+  [programming/english/phrase-templates.md](programming/english/phrase-templates.md)
 - مؤشر الحالة:
 ```text
 Status: Daily Active Drill
@@ -89,13 +89,13 @@ Status: Daily Active Drill
 
 ### 3. اقتناص الدخل الهندسي والتقديم على الوظائف
 - المهارة الموجهة:
-  [.agents/skills/abdo-personal-mentor/SKILL.md](.agents/skills/abdo-personal-mentor/SKILL.md)
+  [blue-agent/skills/abdo-personal-mentor/SKILL.md](blue-agent/skills/abdo-personal-mentor/SKILL.md)
 - الملفات المرتبطة:
-  [engineering-learning/JOB_APPLICATIONS_PIPELINE.md](engineering-learning/JOB_APPLICATIONS_PIPELINE.md)
-  [engineering-learning/targeted-cvs/README.md](engineering-learning/targeted-cvs/README.md)
-  [engineering-learning/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md](engineering-learning/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md)
-  [engineering-learning/career-accelerator/GEMINI_JOB_HUNTER_GEM.md](engineering-learning/career-accelerator/GEMINI_JOB_HUNTER_GEM.md)
-  [engineering-learning/career-accelerator/GLOBAL_LABOR_MARKET_INTELLIGENCE_2026_2030.md](engineering-learning/career-accelerator/GLOBAL_LABOR_MARKET_INTELLIGENCE_2026_2030.md)
+  [programming/career/JOB_APPLICATIONS_PIPELINE.md](programming/career/JOB_APPLICATIONS_PIPELINE.md)
+  [programming/career/targeted-cvs/README.md](programming/career/targeted-cvs/README.md)
+  [programming/career/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md](programming/career/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md)
+  [programming/career/career-accelerator/GEMINI_JOB_HUNTER_GEM.md](programming/career/career-accelerator/GEMINI_JOB_HUNTER_GEM.md)
+  [programming/career/career-accelerator/GLOBAL_LABOR_MARKET_INTELLIGENCE_2026_2030.md](programming/career/career-accelerator/GLOBAL_LABOR_MARKET_INTELLIGENCE_2026_2030.md)
 - مؤشر الحالة:
 ```text
 Status: Active Outbound Pipeline
@@ -103,17 +103,17 @@ Status: Active Outbound Pipeline
 
 ### 4. متجر أرتيفلورا وأمازون مصر
 - المهارة الموجهة:
-  [.agents/skills/amazon-ecommerce-growth/SKILL.md](.agents/skills/amazon-ecommerce-growth/SKILL.md)
+  [blue-agent/skills/amazon-ecommerce-growth/SKILL.md](blue-agent/skills/amazon-ecommerce-growth/SKILL.md)
 - الملفات المرتبطة:
-  [local-business-store/STORE_GROWTH_PLAN.md](local-business-store/STORE_GROWTH_PLAN.md)
-  [local-business-store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md](local-business-store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md)
-  [local-business-store/amazon-operations/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md](local-business-store/amazon-operations/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md)
-  [local-business-store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md](local-business-store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md)
-  [local-business-store/erp-system/README.md](local-business-store/erp-system/README.md)
-  [local-business-store/store-marketing/FREE_MARKETING_TOOLKIT_PLAYBOOK.md](local-business-store/store-marketing/FREE_MARKETING_TOOLKIT_PLAYBOOK.md)
-  [local-business-store/market-research/HOME_DECOR_CATEGORY_AND_BESTSELLERS_REPORT.md](local-business-store/market-research/HOME_DECOR_CATEGORY_AND_BESTSELLERS_REPORT.md)
-  [scripts/amazon-tracker/amazon_competitor_analyzer.py](scripts/amazon-tracker/amazon_competitor_analyzer.py)
-  [scripts/image-processing/remove_background.py](scripts/image-processing/remove_background.py)
+  [store/STORE_GROWTH_PLAN.md](store/STORE_GROWTH_PLAN.md)
+  [store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md](store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md)
+  [store/archive/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md](store/archive/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md)
+  [store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md](store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md)
+  [store/erp-system/README.md](store/erp-system/README.md)
+  [store/store-marketing/FREE_MARKETING_TOOLKIT_PLAYBOOK.md](store/store-marketing/FREE_MARKETING_TOOLKIT_PLAYBOOK.md)
+  [store/market-research/HOME_DECOR_CATEGORY_AND_BESTSELLERS_REPORT.md](store/market-research/HOME_DECOR_CATEGORY_AND_BESTSELLERS_REPORT.md)
+  [store/scripts/amazon-tracker/index.js](store/scripts/amazon-tracker/index.js)
+  [store/scripts/image-processing/remove_background.py](store/scripts/image-processing/remove_background.py)
 - مؤشر الحالة:
 ```text
 Status: Packaging & Pilot Batch Ready
@@ -131,7 +131,7 @@ Status: Packaging & Pilot Batch Ready
 - مستودع الكود على جيت هاب:
   [https://github.com/Abdo5-Mahmoud/devfolio-ai](https://github.com/Abdo5-Mahmoud/devfolio-ai)
 - ملف دستور المساعد في المستودع:
-  [engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
+  [programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
 - الحالة:
 ```text
 Status: Live in Production (38/38 Tests Passing)
@@ -167,7 +167,7 @@ Status: Code on GitHub
 
 ### 5. متجر أمازون مصر
 - التقرير الشامل لاقتصاديات التغليف والتسعير:
-  [local-business-store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md](local-business-store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md)
+  [store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md](store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md)
 - الحالة:
 ```text
 Status: Pilot Batch Ready
@@ -197,15 +197,11 @@ Status: Pilot Batch Ready
   - الغرض: ملف بيانات وسياق عبده الدائم (الخلفية الرياضية، الروتين اليومي، الأجهزة، المبادئ الحاكمة).
   - الحالة: مرجع دائم.
 
-- [PROGRESS_TRACKER.md](PROGRESS_TRACKER.md)
-  - الغرض: لوحة التحكم اليومية الموحدة بالدقيقة لتوزيع ساعات العمل العميق، الجيم، إدارة المتجر، ومتابعة الديون والمهام.
-  - الحالة: مرجع تشغيلي حي ومحدث باستمرار.
-
-- [MODELS_REGISTRY.md](MODELS_REGISTRY.md)
+- [blue-agent/config/MODELS_REGISTRY.md](blue-agent/config/MODELS_REGISTRY.md)
   - الغرض: التوثيق الكامل لمصفوفة النماذج السبعة المجانية وتوزيع المهام حسب الكفاءة والسياق وحدود الاستخدام.
   - الحالة: مرجع تشغيلي للمطور والوكلاء.
 
-- [models-registry.json](models-registry.json)
+- [blue-agent/config/models-registry.json](blue-agent/config/models-registry.json)
   - الغرض: سجل التكوين البرمجي لتعريف النماذج المجانية والمفاتيح وحدود النوافذ بصيغة برمجية قابلة للاستهلاك الآلي.
   - الحالة: ملف تكوين مفعل برمجياً.
 
@@ -221,35 +217,35 @@ Status: Pilot Batch Ready
 
 ### ثانياً: سكيلز ودساتير توجيه الوكلاء
 
-- [.agents/skills/abdo-personal-mentor/SKILL.md](.agents/skills/abdo-personal-mentor/SKILL.md)
+- [blue-agent/skills/abdo-personal-mentor/SKILL.md](blue-agent/skills/abdo-personal-mentor/SKILL.md)
   - الغرض: دستور المنتور الشخصي لعبده، بروتوكولات الفحص الصارم، ومنهجية الانتقال من الرياضيات لقواعد البيانات، ومستويات الإسناد الثلاثة.
   - الحالة: مهارة موجهة نشطة.
 
-- [.agents/skills/amazon-ecommerce-growth/SKILL.md](.agents/skills/amazon-ecommerce-growth/SKILL.md)
+- [blue-agent/skills/amazon-ecommerce-growth/SKILL.md](blue-agent/skills/amazon-ecommerce-growth/SKILL.md)
   - الغرض: الدليل التشغيلي والتسويقي لمتجر أرتيفلورا وبراند فلورا هوم على أمازون مصر وإدارة الإعلانات واقتصاديات الوحدة.
   - الحالة: مهارة تشغيلية نشطة.
 
-- [.agents/skills/autonomous-task-orchestrator/SKILL.md](.agents/skills/autonomous-task-orchestrator/SKILL.md)
+- [blue-agent/skills/autonomous-task-orchestrator/SKILL.md](blue-agent/skills/autonomous-task-orchestrator/SKILL.md)
   - الغرض: إدارة دورة حياة المهام في الخلفية، فرض حد زمني صارم، ومزامنة قضايا جيت هاب وتتبع ديون المهام.
   - الحالة: مهارة أتمتة نشطة.
 
-- [.agents/skills/autonomous-task-orchestrator/references/TASK_DEBT_PROTOCOL.md](.agents/skills/autonomous-task-orchestrator/references/TASK_DEBT_PROTOCOL.md)
+- [blue-agent/skills/autonomous-task-orchestrator/references/TASK_DEBT_PROTOCOL.md](blue-agent/skills/autonomous-task-orchestrator/references/TASK_DEBT_PROTOCOL.md)
   - الغرض: بروتوكول ترحيل ديون المهام ومحاسبة التأخير لمنع تبخر المهام غير المكتملة.
   - الحالة: مرجع تشغيلي صارم.
 
-- [.agents/skills/visual-asset-generation/SKILL.md](.agents/skills/visual-asset-generation/SKILL.md)
+- [blue-agent/skills/visual-asset-generation/SKILL.md](blue-agent/skills/visual-asset-generation/SKILL.md)
   - الغرض: المعايير الهندسية لإنتاج صور المنتجات وتجهيز مشاهد الديكور ثلاثية الأبعاد والتخلص من التشوهات البصرية.
   - الحالة: مهارة بصرية معتمدة.
 
-- [.agents/skills/visual-asset-generation/references/DISTORTION_CHECKLIST.md](.agents/skills/visual-asset-generation/references/DISTORTION_CHECKLIST.md)
+- [blue-agent/skills/visual-asset-generation/references/DISTORTION_CHECKLIST.md](blue-agent/skills/visual-asset-generation/references/DISTORTION_CHECKLIST.md)
   - الغرض: قائمة فحص التشوهات البصرية وتدقيق الإضاءة والنسب والظلال لصور الذكاء الاصطناعي.
   - الحالة: قائمة مراجعة فنية.
 
-- [.agents/skills/visual-asset-generation/references/PROMPT_MATRICES.md](.agents/skills/visual-asset-generation/references/PROMPT_MATRICES.md)
+- [blue-agent/skills/visual-asset-generation/references/PROMPT_MATRICES.md](blue-agent/skills/visual-asset-generation/references/PROMPT_MATRICES.md)
   - الغرض: مصفوفة صياغة الأوامر المتقدمة لإنتاج صور المنتجات بدقة تجارية معتمدة.
   - الحالة: مرجع صياغة البرومبت.
 
-- [.agents/skills/miro-code-explain-on-board/SKILL.md](.agents/skills/miro-code-explain-on-board/SKILL.md)
+- [blue-agent/README.md](blue-agent/README.md)
   - الغرض: مهارة التمثيل المعماري والرسوم البيانية لشجرة الأسئلة والنقاشات على لوحات ميرو.
   - الحالة: مهارة ربط بصري نشطة.
 
@@ -258,139 +254,139 @@ Status: Pilot Batch Ready
 ### ثالثاً: مجلد التعلم الهندسي والتوظيف
 
 #### 1. الكتيبات المرجعية الكبرى:
-- [engineering-learning/DESIGN_PATTERNS_MASTER_HANDBOOK.md](engineering-learning/DESIGN_PATTERNS_MASTER_HANDBOOK.md)
+- [programming/handbooks/DESIGN_PATTERNS_MASTER_HANDBOOK.md](programming/handbooks/DESIGN_PATTERNS_MASTER_HANDBOOK.md)
   - الغرض: الكتيب المرجعي لأنماط التصميم الإنشائية والهيكلية والسلوكية مع أمثلة عملية من دومين المتجر.
   - الحالة: كتيب مرجعي دائم.
 
-- [engineering-learning/SOLID_PRINCIPLES_MASTER_HANDBOOK.md](engineering-learning/SOLID_PRINCIPLES_MASTER_HANDBOOK.md)
+- [programming/handbooks/SOLID_PRINCIPLES_MASTER_HANDBOOK.md](programming/handbooks/SOLID_PRINCIPLES_MASTER_HANDBOOK.md)
   - الغرض: الكتيب المرجعي لمبادئ التصميم الصلبة وفصل الطبقات الأربع وتدقيق كود الوكلاء الأذكياء.
   - الحالة: كتيب مرجعي دائم.
 
-- [engineering-learning/SYSTEM_DESIGN_MASTER_HANDBOOK.md](engineering-learning/SYSTEM_DESIGN_MASTER_HANDBOOK.md)
+- [programming/handbooks/SYSTEM_DESIGN_MASTER_HANDBOOK.md](programming/handbooks/SYSTEM_DESIGN_MASTER_HANDBOOK.md)
   - الغرض: الكتيب المرجعي لتصميم الأنظمة الموزعة، التوسع الأفقي، آليات التخزين المؤقت، ومحددات المعدل، وأمان السيرفرليس.
   - الحالة: كتيب مرجعي دائم.
 
-- [engineering-learning/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md](engineering-learning/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md)
+- [programming/handbooks/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md](programming/handbooks/ALGORITHMS_AND_DATA_STRUCTURES_MASTER_HANDBOOK.md)
   - الغرض: الكتيب المرجعي للخوارزميات وهياكل البيانات العملية المرتكزة على الأساس الرياضي والتحليل الزمني والمكاني.
   - الحالة: كتيب مرجعي دائم.
 
-- [engineering-learning/MODERN_AI_ENGINEERING_MASTER_HANDBOOK.md](engineering-learning/MODERN_AI_ENGINEERING_MASTER_HANDBOOK.md)
+- [programming/handbooks/MODERN_AI_ENGINEERING_MASTER_HANDBOOK.md](programming/handbooks/MODERN_AI_ENGINEERING_MASTER_HANDBOOK.md)
   - الغرض: الكتيب المرجعي لهندسة الذكاء الاصطناعي، بروتوكول سياق النماذج، الحواضن، واستدعاء الأدوات، وحلقات التفكير، والوكلاء الفرعيين.
   - الحالة: كتيب مرجعي دائم.
 
-- [engineering-learning/AI_CURRICULUM_QUESTION_TREE.md](engineering-learning/AI_CURRICULUM_QUESTION_TREE.md)
+- [programming/handbooks/AI_CURRICULUM_QUESTION_TREE.md](programming/handbooks/AI_CURRICULUM_QUESTION_TREE.md)
   - الغرض: الشجرة التفاعلية لتتبع أسئلة عبده ونقاشات التعمق والنتائج المحسومة مع الربط بميرو.
   - الحالة: سجل وجراف تفاعلي متنامي.
 
-- [engineering-learning/SUBAGENT_DAG_VISUALIZER_GUIDE.md](engineering-learning/SUBAGENT_DAG_VISUALIZER_GUIDE.md)
+- [programming/handbooks/SUBAGENT_DAG_VISUALIZER_GUIDE.md](programming/handbooks/SUBAGENT_DAG_VISUALIZER_GUIDE.md)
   - الغرض: الدليل المرجعي لتتبع ومراقبة مهام الوكلاء الفرعيين وتحويل المخططات إلى جراف مرئي في ميرو.
   - الحالة: أداة مراقبة معتمدة.
 
 #### 2. الملاحظات الهندسية ومساعد ديفوليو:
-- [engineering-learning/LEARNING_NOTES.md](engineering-learning/LEARNING_NOTES.md)
+- [programming/notes/LEARNING_NOTES.md](programming/notes/LEARNING_NOTES.md)
   - الغرض: السجل الميداني لتوثيق 16 مفهوماً معمارياً تم تطبيقها واجتياز اختباراتها عملياً بمستويات الإسناد الثلاثة.
   - الحالة: سجل نشط ومحدث مع كل تحدي.
 
-- [engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](engineering-learning/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
+- [programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md](programming/notes/DEVFOLIO_AGENT_SYSTEM_PROMPT.md)
   - الغرض: برومبت النظام المعتمد لمساعد ديفوليو لفرض النبرة الحازمة وحماية أجنحة الاختبارات الـ 38.
   - الحالة: وثيقة تشغيلية للإنتاج.
 
-- [engineering-learning/DEEP_ENGINEERING_CURRICULUM_AND_SCHEDULE.md](engineering-learning/DEEP_ENGINEERING_CURRICULUM_AND_SCHEDULE.md)
+- [programming/curriculum/DEEP_ENGINEERING_CURRICULUM_AND_SCHEDULE.md](programming/curriculum/DEEP_ENGINEERING_CURRICULUM_AND_SCHEDULE.md)
   - الغرض: المنهج الدراسي العميق لتطوير المهارات الهندسية وجدول التحديات التقنية الدورية.
   - الحالة: منهج تدريبي معتمد.
 
-- [engineering-learning/MODELS_COMPLIANCE_SCORECARD.md](engineering-learning/MODELS_COMPLIANCE_SCORECARD.md)
+- [programming/notes/MODELS_COMPLIANCE_SCORECARD.md](programming/notes/MODELS_COMPLIANCE_SCORECARD.md)
   - الغرض: بطاقة قياس التزام النماذج الذكية بالقواعد الهندسية وتصنيف دقتها في التوليد.
   - الحالة: أداة تقييم ومراقبة.
 
-- [engineering-learning/REFERENCE_STAGING_BENCHMARK.md](engineering-learning/REFERENCE_STAGING_BENCHMARK.md)
+- [programming/notes/REFERENCE_STAGING_BENCHMARK.md](programming/notes/REFERENCE_STAGING_BENCHMARK.md)
   - الغرض: معيار اختبار بيئة التجهيز والمقارنة المعيارية للأداء قبل النشر على الإنتاج.
   - الحالة: مرجع جودة.
 
-- [engineering-learning/decor-store-engine/ROADMAP_AND_AGILE_SPRINTS.md](engineering-learning/decor-store-engine/ROADMAP_AND_AGILE_SPRINTS.md)
+- [programming/curriculum/decor-store-engine/ROADMAP_AND_AGILE_SPRINTS.md](programming/curriculum/decor-store-engine/ROADMAP_AND_AGILE_SPRINTS.md)
   - الغرض: خارطة طريق محرك متجر الديكور وتقسيم السبرنتات الرأسية للربط مع قاعدة البيانات والتوثيق والتحكم بالوصول.
   - الحالة: خطة مشروع كاملة.
 
 #### 3. التحديات التقنية اليومية:
-- [engineering-learning/daily-challenges/WORKFLOW.md](engineering-learning/daily-challenges/WORKFLOW.md)
+- [programming/daily-challenges/WORKFLOW.md](programming/daily-challenges/WORKFLOW.md)
   - الغرض: سير عمل التحدي اليومي، قواعد التسليم، التقييم، وكتابة الحلول الذاتية.
   - الحالة: دليل عمل تنفيذي.
 
-- [engineering-learning/daily-challenges/challenges/README.md](engineering-learning/daily-challenges/challenges/README.md)
+- [programming/daily-challenges/challenges/README.md](programming/daily-challenges/challenges/README.md)
   - الغرض: مجلد يحتوي على مواصفات التحديات البرمجية المستقلة لأنماط التصميم ومبادئ الجودة.
   - الحالة: بنك تحديات هندسية.
 
-- [engineering-learning/daily-challenges/solutions/README.md](engineering-learning/daily-challenges/solutions/README.md)
+- [programming/daily-challenges/solutions/README.md](programming/daily-challenges/solutions/README.md)
   - الغرض: الحلول المرجعية النموذجية المعتمدة هندسياً للتحديات البرمجية.
   - الحالة: مرجع معياري للأكواد.
 
-- [engineering-learning/daily-challenges/my-solutions/README.md](engineering-learning/daily-challenges/my-solutions/README.md)
+- [programming/daily-challenges/my-solutions/README.md](programming/daily-challenges/my-solutions/README.md)
   - الغرض: الأكواد البرمجية التي كتبها عبده بنفسه لإثبات الفهم والتطبيق المستقل.
   - الحالة: معرض حلول ذاتية.
 
-- [engineering-learning/daily-challenges/grilling-quizzes/README.md](engineering-learning/daily-challenges/grilling-quizzes/README.md)
+- [programming/daily-challenges/grilling-quizzes/README.md](programming/daily-challenges/grilling-quizzes/README.md)
   - الغرض: كويزات الاستجواب التقني العنيف لاختبار الفهم النظري والبديهة البرمجية بدون حفظ سطحي.
   - الحالة: بنك كويزات تقييمية.
 
 #### 4. محرك تسريع المسار المهني والتقديمات:
-- [engineering-learning/CAREER_ACCELERATION_PLAN.md](engineering-learning/CAREER_ACCELERATION_PLAN.md)
+- [programming/career/CAREER_ACCELERATION_PLAN.md](programming/career/CAREER_ACCELERATION_PLAN.md)
   - الغرض: الخطة الشاملة لاقتناص أول فرصة عمل برمجية، تجهيز الملفات، واستراتيجية بناء الحضور الرقمي.
   - الحالة: خطة استراتيجية نشطة.
 
-- [engineering-learning/JOB_APPLICATIONS_PIPELINE.md](engineering-learning/JOB_APPLICATIONS_PIPELINE.md)
+- [programming/career/JOB_APPLICATIONS_PIPELINE.md](programming/career/JOB_APPLICATIONS_PIPELINE.md)
   - الغرض: جدول متابعة التقديمات اليومية، تفاصيل الشركات، جهات الاتصال، وتواريخ المتابعة.
   - الحالة: سجل متابعة يومي.
 
-- [engineering-learning/career-accelerator/GEMINI_JOB_HUNTER_GEM.md](engineering-learning/career-accelerator/GEMINI_JOB_HUNTER_GEM.md)
+- [programming/career/career-accelerator/GEMINI_JOB_HUNTER_GEM.md](programming/career/career-accelerator/GEMINI_JOB_HUNTER_GEM.md)
   - الغرض: تكوين مساعد ذكي لاصطياد الوظائف وفلترة متطلبات السوق وصياغة خطابات التقديم الدقيقة.
   - الحالة: أداة دعم توظيف.
 
-- [engineering-learning/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md](engineering-learning/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md)
+- [programming/career/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md](programming/career/career-accelerator/LINKEDIN_CONTENT_PLAYBOOK.md)
   - الغرض: دليل نشر التعلم علناً وصناعة المحتوى الهندسي الموثوق لجذب مديري التوظيف.
   - الحالة: دليل محتوى معتمد.
 
-- [engineering-learning/career-accelerator/LINKEDIN_ORDER_ENGINE_POST.md](engineering-learning/career-accelerator/LINKEDIN_ORDER_ENGINE_POST.md)
+- [programming/career/career-accelerator/LINKEDIN_ORDER_ENGINE_POST.md](programming/career/career-accelerator/LINKEDIN_ORDER_ENGINE_POST.md)
   - الغرض: مسودة منشور هندسي احترافي يشرح معمارية محرك الطلبات الموحد وأنماط التصميم.
   - الحالة: منشور جاهز للنشر.
 
-- [engineering-learning/career-accelerator/LINKEDIN_RATE_LIMITER_POST.md](engineering-learning/career-accelerator/LINKEDIN_RATE_LIMITER_POST.md)
+- [programming/career/career-accelerator/LINKEDIN_RATE_LIMITER_POST.md](programming/career/career-accelerator/LINKEDIN_RATE_LIMITER_POST.md)
   - الغرض: مسودة منشور هندسي تفصيلي يشرح بناء محدد الطلبات في بيئة السيرفرليس وحماية الذاكرة.
   - الحالة: منشور معتمد.
 
-- [engineering-learning/targeted-cvs/README.md](engineering-learning/targeted-cvs/README.md)
+- [programming/career/targeted-cvs/README.md](programming/career/targeted-cvs/README.md)
   - الغرض: بروتوكول تخصيص السير الذاتية وإرشادات التصدير بصيغة صفحة واحدة لا غير.
   - الحالة: دليل تشغيلي للسير.
 
-- [engineering-learning/targeted-cvs/CV_FRONTEND_REACT_SPECIALIST.md](engineering-learning/targeted-cvs/CV_FRONTEND_REACT_SPECIALIST.md)
+- [programming/career/targeted-cvs/CV_FRONTEND_REACT_SPECIALIST.md](programming/career/targeted-cvs/CV_FRONTEND_REACT_SPECIALIST.md)
   - الغرض: السيرة الذاتية المركزة على تخصص تطوير الواجهات الأمامية ورياكت ونيكست.
   - الحالة: سيرة معتمدة ومحدثة.
 
-- [engineering-learning/targeted-cvs/CV_FULLSTACK_TYPESCRIPT_ENGINEER.md](engineering-learning/targeted-cvs/CV_FULLSTACK_TYPESCRIPT_ENGINEER.md)
+- [programming/career/targeted-cvs/CV_FULLSTACK_TYPESCRIPT_ENGINEER.md](programming/career/targeted-cvs/CV_FULLSTACK_TYPESCRIPT_ENGINEER.md)
   - الغرض: السيرة الذاتية الشاملة لدور مهندس تايب سكريبت المتكامل للمشاريع الكبيرة.
   - الحالة: سيرة معتمدة ومحدثة.
 
-- [engineering-learning/targeted-cvs/CV_VODAFONE_FRONTEND_DEVELOPER.md](engineering-learning/targeted-cvs/CV_VODAFONE_FRONTEND_DEVELOPER.md)
+- [programming/career/targeted-cvs/CV_VODAFONE_FRONTEND_DEVELOPER.md](programming/career/targeted-cvs/CV_VODAFONE_FRONTEND_DEVELOPER.md)
   - الغرض: السيرة الذاتية المفصلة والمطابقة لمعايير ومتطلبات شركة فودافون مصر.
   - الحالة: سيرة مخصصة ومقدم بها.
 
 #### 5. تدريب الإنجليزية والمحادثات:
-- [engineering-learning/ENGLISH_MASTERY_LOG.md](engineering-learning/ENGLISH_MASTERY_LOG.md)
+- [programming/english/ENGLISH_MASTERY_LOG.md](programming/english/ENGLISH_MASTERY_LOG.md)
   - الغرض: السجل الرئيسي لترقية العبارات ومقارنة الصياغة الضعيفة مع صياغة كبار المهندسين.
   - الحالة: سجل تدريب حي ومستمر.
 
-- [engineering-learning/english-mastery/phrase-templates.md](engineering-learning/english-mastery/phrase-templates.md)
+- [programming/english/phrase-templates.md](programming/english/phrase-templates.md)
   - الغرض: قوالب جاهزة ومصطلحات هندسية للمحادثات التقنية واجتماعات العمل اليومية.
   - الحالة: بنك عبارات سريع.
 
-- [engineering-learning/english-mastery/strike-tracker.md](engineering-learning/english-mastery/strike-tracker.md)
+- [programming/english/strike-tracker.md](programming/english/strike-tracker.md)
   - الغرض: متتبع الالتزام بالتدريب اليومي الصوتي وتوثيق التتابع دون انقطاع.
   - الحالة: أداة تحفيز ومتابعة.
 
-- [engineering-learning/english-mastery/vocabulary-vault.md](engineering-learning/english-mastery/vocabulary-vault.md)
+- [programming/english/vocabulary-vault.md](programming/english/vocabulary-vault.md)
   - الغرض: خزانة المفردات والمصطلحات الاحترافية الجديدة المكتسبة مع أمثلة السياق.
   - الحالة: قاموس مصطلحات متجدد.
 
-- [engineering-learning/english-mastery/voice-practice-log.md](engineering-learning/english-mastery/voice-practice-log.md)
+- [programming/english/voice-practice-log.md](programming/english/voice-practice-log.md)
   - الغرض: سجل جلسات التدريب الصوتي وملاحظات تحسين النطق ومخارج الحروف.
   - الحالة: سجل تدريب صوتي.
 
@@ -399,101 +395,101 @@ Status: Pilot Batch Ready
 ### رابعاً: بيزنس المتجر المحلي والتجارة الإلكترونية
 
 #### 1. استراتيجية المتجر العامة:
-- [local-business-store/README.md](local-business-store/README.md)
+- [store/README.md](store/README.md)
   - الغرض: لوحة القيادة والفهرس الشامل لملفات إدارة متجر أرتيفلورا وبراند فلورا هوم.
   - الحالة: دليل تشغيلي رئيسي للمتجر.
 
-- [local-business-store/STORE_GROWTH_PLAN.md](local-business-store/STORE_GROWTH_PLAN.md)
+- [store/STORE_GROWTH_PLAN.md](store/STORE_GROWTH_PLAN.md)
   - الغرض: خطة نمو المتجر ومضاعفة المبيعات عبر ربط العمليات المحلية بالتجارة الإلكترونية.
   - الحالة: خطة استراتيجية معتمدة.
 
 #### 2. عمليات متجر أمازون مصر:
-- [local-business-store/amazon-operations/README.md](local-business-store/amazon-operations/README.md)
+- [store/amazon-operations/README.md](store/amazon-operations/README.md)
   - الغرض: دليل قسم عمليات وتجارة أمازون مصر وقائمة الوثائق التشغيلية المعتمدة.
   - الحالة: فهرس القسم.
 
-- [local-business-store/amazon-operations/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md](local-business-store/amazon-operations/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md)
+- [store/archive/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md](store/archive/AMAZON_EGYPT_LISTING_BLUEPRINT_PLANT_30CM.md)
   - الغرض: المخطط الكامل لإدراج منتج نبات الزينة 30 سم (العنوان، النقاط البارزة، الوصف، الكلمات المفتاحية).
   - الحالة: وثيقة إدراج مكتملة.
 
-- [local-business-store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md](local-business-store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md)
+- [store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md](store/amazon-operations/AMAZON_MARKET_AUDIT_FLOWER_VASES.md)
   - الغرض: مسح شامل لأسعار المنافسين وهوامش الربح لفئات فازات الورد والزرع الصناعي على أمازون مصر.
   - الحالة: دراسة جدوى تسويقية.
 
-- [local-business-store/amazon-operations/AMAZON_PPC_LAUNCH_CAMPAIGN_SPEC.md](local-business-store/amazon-operations/AMAZON_PPC_LAUNCH_CAMPAIGN_SPEC.md)
+- [store/archive/AMAZON_PPC_LAUNCH_CAMPAIGN_SPEC.md](store/archive/AMAZON_PPC_LAUNCH_CAMPAIGN_SPEC.md)
   - الغرض: مواصفات حملات الإعلانات الممولة للإطلاق على أمازون مصر وتقسيم الكلمات والمزايدات والميزانية.
   - الحالة: خطة إعلانية معتمدة.
 
-- [local-business-store/amazon-operations/EASY_SHIP_VS_FBA_MASTER_REPORT.md](local-business-store/amazon-operations/EASY_SHIP_VS_FBA_MASTER_REPORT.md)
+- [store/archive/EASY_SHIP_VS_FBA_MASTER_REPORT.md](store/archive/EASY_SHIP_VS_FBA_MASTER_REPORT.md)
   - الغرض: مقارنة مالية وتشغيلية مفصلة بين الشحن عبر إيزي شيب والشحن عبر مستودعات أمازون مع جدول العمولات.
   - الحالة: تقرير قرار استراتيجي.
 
-- [local-business-store/amazon-operations/FBA_SHIPMENT_INBOUND_RECORD_19PCS.md](local-business-store/amazon-operations/FBA_SHIPMENT_INBOUND_RECORD_19PCS.md)
+- [store/amazon-operations/AMAZON_LILIUM_MASTER_DOSSIER.md](store/amazon-operations/AMAZON_LILIUM_MASTER_DOSSIER.md)
   - الغرض: السجل الماستر الرسمي لشحنة التوريد الأولى (19 قطعة - 2 كرتونة) شامل أرقام التتبع وبوالص ATS وتوزيعة الأوزان والمصاريف.
   - الحالة: سجل تشغيلي نشط ومعتمد للشحنة الحالية.
 
 #### 3. التغليف واقتصاديات الموردين:
-- [local-business-store/packaging-and-suppliers/README.md](local-business-store/packaging-and-suppliers/README.md)
+- [store/packaging-and-suppliers/README.md](store/packaging-and-suppliers/README.md)
   - الغرض: دليل قسم التغليف وموردي الخامات وقائمة الملفات والتقارير المالية المعتمدة.
   - الحالة: فهرس القسم.
 
-- [local-business-store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md](local-business-store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md)
+- [store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md](store/packaging-and-suppliers/FLORA_HOME_PACKAGING_AND_PRICING_REPORT.md)
   - الغرض: التقرير الرئيسي الشامل لمواصفات وتكاليف التغليف، الكراتين، البابلز، الاستيكرات، وسيناريوهات الأرباح، مع أرقام وبيانات مصنع النيل والموردين البدلاء.
   - الحالة: تقرير مالي وتشغيلي معتمد 100%.
 
 #### 4. استخبارات السوق والمنافسين:
-- [local-business-store/market-intelligence/SPONSORED_ADS_COMPETITOR_RADAR.md](local-business-store/market-intelligence/SPONSORED_ADS_COMPETITOR_RADAR.md)
+- [store/market-intelligence/SPONSORED_ADS_COMPETITOR_RADAR.md](store/market-intelligence/SPONSORED_ADS_COMPETITOR_RADAR.md)
   - الغرض: رادار رصد إعلانات المنافسين المباشرين والمنتجات التي تستحوذ على الصفحة الأولى في فئة الديكور.
   - الحالة: تقرير استخبارات تنافسية.
 
-- [local-business-store/market-intelligence/DAILY_MARKET_BRIEFING_2026-10-02.md](local-business-store/market-intelligence/DAILY_MARKET_BRIEFING_2026-10-02.md)
+- [store/market-intelligence/DAILY_MARKET_BRIEFING_2026-10-02.md](store/market-intelligence/DAILY_MARKET_BRIEFING_2026-10-02.md)
   - الغرض: تقرير الرصد المرجعي الشامل لحركة الأسعار والمنتجات الرائجة والمنافسين على أمازون مصر.
   - الحالة: مرجع استخباراتي نشط ومطابق لقاعدة البيانات.
 
 #### 5. نظام إدارة المخازن والمحاسبة:
-- [local-business-store/erp-system/README.md](local-business-store/erp-system/README.md)
+- [store/erp-system/README.md](store/erp-system/README.md)
   - الغرض: التوثيق العام لنظام إدارة المخزون والمبيعات والمشتريات لمتجر أرتيفلورا.
   - الحالة: دليل نظام العمليات.
 
-- [local-business-store/erp-system/ARTIFLORA_SYSTEM_UPGRADE_SOP.md](local-business-store/erp-system/ARTIFLORA_SYSTEM_UPGRADE_SOP.md)
+- [store/erp-system/ARTIFLORA_SYSTEM_UPGRADE_SOP.md](store/erp-system/ARTIFLORA_SYSTEM_UPGRADE_SOP.md)
   - الغرض: إجراءات التشغيل القياسية لترقية نظام المحل وإدخال الباركود وجرد المنتجات وتتبع الإيرادات.
   - الحالة: إجراءات تشغيل قياسية.
 
 #### 6. الشؤون القانونية والضرائب:
-- [local-business-store/legal-and-tax/README.md](local-business-store/legal-and-tax/README.md)
+- [store/legal-and-tax/README.md](store/legal-and-tax/README.md)
   - الغرض: الإرشادات القانونية والضريبية الخاصة بالسجل التجاري والبطاقة الضريبية والفاتورة الإلكترونية لمتجر التجزئة.
   - الحالة: ملف مرجعي قانوني.
 
 #### 7. التسويق وصناعة المحتوى والميديا:
-- [local-business-store/store-marketing/WORKFLOW.md](local-business-store/store-marketing/WORKFLOW.md)
+- [store/store-marketing/WORKFLOW.md](store/store-marketing/WORKFLOW.md)
   - الغرض: بروتوكول تصوير المنتجات، تحرير الفيديو، وإنتاج المحتوى البصري لوسائل التواصل الاجتماعي.
   - الحالة: سير عمل تسويقي معتمد.
 
-- [local-business-store/store-marketing/catalog.md](local-business-store/store-marketing/catalog.md)
+- [store/store-marketing/catalog.md](store/store-marketing/catalog.md)
   - الغرض: الكتالوج الوصفي الشامل لكافة منتجات المتجر بأسعارها وأبعادها وأكوادها المميزة.
   - الحالة: كتالوج منتجات متكامل.
 
-- [local-business-store/store-marketing/AI_AGENTS_SPECIFICATIONS.md](local-business-store/store-marketing/AI_AGENTS_SPECIFICATIONS.md)
+- [store/store-marketing/AI_AGENTS_SPECIFICATIONS.md](store/store-marketing/AI_AGENTS_SPECIFICATIONS.md)
   - الغرض: مواصفات وكلاء الذكاء الاصطناعي الموجهين لكتابة الإعلانات وتوليد المشاهد البصرية.
   - الحالة: دستور وكلاء التسويق.
 
-- [local-business-store/store-marketing/AHMED_HELAL_MEDIA_BUYING_MASTER_BREIFING.md](local-business-store/store-marketing/AHMED_HELAL_MEDIA_BUYING_MASTER_BREIFING.md)
+- [store/store-marketing/AHMED_HELAL_MEDIA_BUYING_MASTER_BREAKDOWN.md](store/store-marketing/AHMED_HELAL_MEDIA_BUYING_MASTER_BREAKDOWN.md)
   - الغرض: البريفينج الشامل لإدارة الحملات الإعلانية الممولة على منصات ميتا مع متخصص الإعلانات.
   - الحالة: وثيقة بريف تسويقية.
 
-- [local-business-store/store-marketing/copy/README.md](local-business-store/store-marketing/copy/README.md)
+- [store/store-marketing/copy/README.md](store/store-marketing/copy/README.md)
   - الغرض: نصوص وحزم كتابة الإعلانات لمختلف المنتجات والبوكيهات والقطع الكريستالية.
   - الحالة: بنك نصوص إعلانية.
 
-- [local-business-store/store-marketing/packaging-mockups/README.md](local-business-store/store-marketing/packaging-mockups/README.md)
+- [store/store-marketing/packaging-mockups/README.md](store/store-marketing/packaging-mockups/README.md)
   - الغرض: أصول وتصميمات استيكر البراند الدائري 6 سم وموك آب الكراتين الفردية للتجهيز والطباعة.
   - الحالة: ملفات أصول بصرية جاهزة للمطبعة.
 
-- [local-business-store/store-marketing/AmazonProducts/README.md](local-business-store/store-marketing/AmazonProducts/README.md)
+- [store/store-marketing/AmazonProducts/README.md](store/store-marketing/AmazonProducts/README.md)
   - الغرض: أصول الصور للمنتجات المعروضة على أمازون مصر مقسمة للصور الخام والمعدلة والإنفوجرافيك.
   - الحالة: مجلد أصول التصوير.
 
-- [local-business-store/store-marketing/reels/README.md](local-business-store/store-marketing/reels/README.md)
+- [store/store-marketing/reels/README.md](store/store-marketing/reels/README.md)
   - الغرض: كود وأصول فيديو الريلز الترويجي السريع لنباتات الزينة المعتمد للنشر.
   - الحالة: أصول ريلز منجزة.
 
@@ -501,47 +497,47 @@ Status: Pilot Batch Ready
 
 ### خامساً: أدوات وسكربتات الأتمتة والاختبارات
 
-- [scripts/manage_task_lifecycle.ps1](scripts/manage_task_lifecycle.ps1)
+- [blue-agent/scripts/manage_task_lifecycle.ps1](blue-agent/scripts/manage_task_lifecycle.ps1)
   - الغرض: سكربت أتمتة لإدارة دورة حياة المهام في الخلفية وتسجيل المهام المؤجلة في سجل التتبع تلقائياً.
   - الحالة: سكربت تشغيلي مختبر بنجاح.
 
-- [tests/test_manage_task_lifecycle.ps1](tests/test_manage_task_lifecycle.ps1)
+- [blue-agent/scripts/tests/test_manage_task_lifecycle.ps1](blue-agent/scripts/tests/test_manage_task_lifecycle.ps1)
   - الغرض: جناح اختبارات التحقق من صحة عمل سكربت إدارة المهام.
   - الحالة: اختبارات خضراء وناجحة بنسبة 100%.
 
-- [scripts/audit_image_quality.ps1](scripts/audit_image_quality.ps1)
+- [store/scripts/audit_image_quality.ps1](store/scripts/audit_image_quality.ps1)
   - الغرض: سكربت فحص جودة وتناسق صور المنتجات البصرية والتأكد من مطابقتها للأبعاد وغياب التشوهات.
   - الحالة: سكربت تدقيق معتمد.
 
-- [tests/test_audit_image_quality.ps1](tests/test_audit_image_quality.ps1)
+- [store/scripts/tests/test_audit_image_quality.ps1](store/scripts/tests/test_audit_image_quality.ps1)
   - الغرض: جناح اختبارات التحقق من عمل سكربت تدقيق جودة الصور.
   - الحالة: اختبارات خضراء وناجحة بنسبة 100%.
 
-- [scripts/audit_text_formatting.js](scripts/audit_text_formatting.js)
+- [blue-agent/scripts/audit_text_formatting.js](blue-agent/scripts/audit_text_formatting.js)
   - الغرض: سكربت التحقق الصارم من قاعدة فصل السطور ومنع اختلاط الكلمات الإنجليزية داخل الجمل العربية.
   - الحالة: أداة تدقيق جودة النصوص.
 
-- [scripts/amazon-tracker/README.md](scripts/amazon-tracker/README.md)
+- [store/scripts/amazon-tracker/README.md](store/scripts/amazon-tracker/README.md)
   - الغرض: منظومة برمجية متكاملة لجمع بيانات الأسعار ورصد إعلانات المنافسين وتحليل ترتيب المنتجات على أمازون مصر.
   - الحالة: منظومة رصد وتتبع نشطة.
 
-- [scripts/marketing_calculator.py](scripts/marketing_calculator.py)
+- [store/scripts/marketing_calculator.py](store/scripts/marketing_calculator.py)
   - الغرض: أداة حسابية سريعة لحساب اقتصاديات الإعلانات ونسب التحويل وعوائد الحملات.
   - الحالة: أداة حسابية مساعدة.
 
-- [scripts/generate_campaign_pack.py](scripts/generate_campaign_pack.py)
+- [store/scripts/generate_campaign_pack.py](store/scripts/generate_campaign_pack.py)
   - الغرض: أداة توليد حزم الحملات التسويقية ونصوص الإعلانات وتجهيزها للنشر.
   - الحالة: سكربت توليد محتوى.
 
-- [scripts/optimize_hero_image.ps1](scripts/optimize_hero_image.ps1)
+- [store/scripts/optimize_hero_image.ps1](store/scripts/optimize_hero_image.ps1)
   - الغرض: تحسين وضغط صور الواجهة والمنتجات لتسريع التحميل ومطابقة معايير العرض.
   - الحالة: أداة معالجة وسائط.
 
-- [scripts/test_mcp_connectivity.ps1](scripts/test_mcp_connectivity.ps1)
+- [blue-agent/scripts/test_mcp_connectivity.ps1](blue-agent/scripts/test_mcp_connectivity.ps1)
   - الغرض: اختبار جاهزية واستقرار الاتصال بخوادم بروتوكول سياق النماذج الخارجية.
   - الحالة: سكربت فحص اتصال.
 
-- [scripts/update-superpowers.ps1](scripts/update-superpowers.ps1)
+- [blue-agent/scripts/update-superpowers.ps1](blue-agent/scripts/update-superpowers.ps1)
   - الغرض: مزامنة وتحديث حزمة مهارات السوبر باورز ومكونات التشغيل في بيئة العمل.
   - الحالة: أداة تحديث بنية تحتية.
 
@@ -549,59 +545,59 @@ Status: Pilot Batch Ready
 
 ### سادساً: حزمة القدرات التشغيلية المتقدمة
 
-- [superpowers/skills/using-superpowers/SKILL.md](superpowers/skills/using-superpowers/SKILL.md)
+- [blue-agent/superpowers/skills/using-superpowers/SKILL.md](blue-agent/superpowers/skills/using-superpowers/SKILL.md)
   - الغرض: المهارة الأساسية الحاكمة لتفعيل مهارات السوبر باورز الإلزامية قبل كتابة الكود.
   - الحالة: مهارة عليا مفعلة.
 
-- [superpowers/skills/brainstorming/SKILL.md](superpowers/skills/brainstorming/SKILL.md)
+- [blue-agent/superpowers/skills/brainstorming/SKILL.md](blue-agent/superpowers/skills/brainstorming/SKILL.md)
   - الغرض: مهارة استكشاف المتطلبات وتصميم الحلول المعمارية والموافقة عليها قبل التنفيذ.
   - الحالة: مهارة مرحلة التصميم الأولى.
 
-- [superpowers/skills/writing-plans/SKILL.md](superpowers/skills/writing-plans/SKILL.md)
+- [blue-agent/superpowers/skills/writing-plans/SKILL.md](blue-agent/superpowers/skills/writing-plans/SKILL.md)
   - الغرض: تفكيك التصاميم المعتمدة إلى خطط عمل دقيقة ومهام تفصيلية صغيرة قابلة للاختبار.
   - الحالة: مهارة التخطيط المرحلي.
 
-- [superpowers/skills/test-driven-development/SKILL.md](superpowers/skills/test-driven-development/SKILL.md)
+- [blue-agent/superpowers/skills/test-driven-development/SKILL.md](blue-agent/superpowers/skills/test-driven-development/SKILL.md)
   - الغرض: كتابة الاختبارات الفاشلة أولاً قبل الكود الفعلي ثم النجاح ثم إعادة الهيكلة.
   - الحالة: مهارة التطوير الموجه بالاختبارات.
 
-- [superpowers/skills/executing-plans/SKILL.md](superpowers/skills/executing-plans/SKILL.md)
+- [blue-agent/superpowers/skills/executing-plans/SKILL.md](blue-agent/superpowers/skills/executing-plans/SKILL.md)
   - الغرض: تنفيذ خطط العمل المعتمدة خطوة بخطوة مع الفحص المستمر.
   - الحالة: مهارة التنفيذ المباشر.
 
-- [superpowers/skills/subagent-driven-development/SKILL.md](superpowers/skills/subagent-driven-development/SKILL.md)
+- [blue-agent/superpowers/skills/subagent-driven-development/SKILL.md](blue-agent/superpowers/skills/subagent-driven-development/SKILL.md)
   - الغرض: تفويض المهام لوكلاء فرعيين متخصصين مع مراجعة ثنائية مستقلة لكل مهمة.
   - الحالة: مهارة توزيع العمل.
 
-- [superpowers/skills/systematic-debugging/SKILL.md](superpowers/skills/systematic-debugging/SKILL.md)
+- [blue-agent/superpowers/skills/systematic-debugging/SKILL.md](blue-agent/superpowers/skills/systematic-debugging/SKILL.md)
   - الغرض: عزل المشاكل البرمجية وتتبع أسبابها الجذرية بدون تخمين وسقف زمني 20 دقيقة كحد أقصى.
   - الحالة: مهارة تصحيح الأخطاء.
 
-- [superpowers/skills/verification-before-completion/SKILL.md](superpowers/skills/verification-before-completion/SKILL.md)
+- [blue-agent/superpowers/skills/verification-before-completion/SKILL.md](blue-agent/superpowers/skills/verification-before-completion/SKILL.md)
   - الغرض: إلزام التحقق بالأدلة وسطور الأوامر قبل إعلان اكتمال أي مهمة برمجية.
   - الحالة: مهارة التدقيق النهائي الإلزامية.
 
-- [superpowers/skills/requesting-code-review/SKILL.md](superpowers/skills/requesting-code-review/SKILL.md)
+- [blue-agent/superpowers/skills/requesting-code-review/SKILL.md](blue-agent/superpowers/skills/requesting-code-review/SKILL.md)
   - الغرض: طلب تدقيق كود مستقل وصارم قبل دمج التعديلات.
   - الحالة: مهارة مراجعة الكود.
 
-- [superpowers/skills/receiving-code-review/SKILL.md](superpowers/skills/receiving-code-review/SKILL.md)
+- [blue-agent/superpowers/skills/receiving-code-review/SKILL.md](blue-agent/superpowers/skills/receiving-code-review/SKILL.md)
   - الغرض: استقبال ملاحظات تدقيق الكود وتطبيقها باحترافية والتحقق منها.
   - الحالة: مهارة استيعاب الملاحظات.
 
-- [superpowers/skills/dispatching-parallel-agents/SKILL.md](superpowers/skills/dispatching-parallel-agents/SKILL.md)
+- [blue-agent/superpowers/skills/dispatching-parallel-agents/SKILL.md](blue-agent/superpowers/skills/dispatching-parallel-agents/SKILL.md)
   - الغرض: تشغيل وكلاء متزامنين لتنفيذ المهام المستقلة المتوازية.
   - الحالة: مهارة التوازي.
 
-- [superpowers/skills/using-git-worktrees/SKILL.md](superpowers/skills/using-git-worktrees/SKILL.md)
+- [blue-agent/superpowers/skills/using-git-worktrees/SKILL.md](blue-agent/superpowers/skills/using-git-worktrees/SKILL.md)
   - الغرض: عزل الفروع البرمجية والميزات في مساحات عمل فرعية مستقلة وسريعة.
   - الحالة: مهارة عزل الفروع.
 
-- [superpowers/skills/finishing-a-development-branch/SKILL.md](superpowers/skills/finishing-a-development-branch/SKILL.md)
+- [blue-agent/superpowers/skills/finishing-a-development-branch/SKILL.md](blue-agent/superpowers/skills/finishing-a-development-branch/SKILL.md)
   - الغرض: إنهاء الفروع البرمجية ومراجعتها ودمجها وتنظيفها بسلاسة.
   - الحالة: مهارة الدمج النهائي.
 
-- [superpowers/skills/diagnosing-superpowers/SKILL.md](superpowers/skills/diagnosing-superpowers/SKILL.md)
+- [blue-agent/superpowers/skills/diagnosing-superpowers/SKILL.md](blue-agent/superpowers/skills/diagnosing-superpowers/SKILL.md)
   - الغرض: تشخيص أعطال حزمة السوبر باورز وعلاجها ذاتياً.
   - الحالة: مهارة العلاج الذاتي.
 
@@ -621,7 +617,7 @@ Mongoose Cache Poisoning & In-Flight Promise Caching
   - المشكلة: إعادة بناء الاتصال في كل طلب، وتسمم الذاكرة بوعود فاشلة، وسباق الطلبات المتزامنة.
   - الحل: حفظ الوعد غير المتزامن فوراً في المتغير العام لمنع تكرار الاتصال وتفريغه عند الخطأ.
   - الشرح المفصل:
-    [engineering-learning/LEARNING_NOTES.md](engineering-learning/LEARNING_NOTES.md#02-mongoose-promise-caching--cache-poisoning-nextjs-serverless)
+    [programming/notes/LEARNING_NOTES.md](programming/notes/LEARNING_NOTES.md#02-mongoose-promise-caching--cache-poisoning-nextjs-serverless)
 
 - تصنيف الإسناد:
 ```text
@@ -634,7 +630,7 @@ Serverless Container Freeze & after()
   - المشكلة: الدوال غير المتزامنة التي تعمل بدون انتظار تتجمد عند إرسال الرد للعميل في بيئات السيرفرليس.
   - الحل: استخدام دالة التنفيذ اللاحق لتنفيذ المهام الخلفية بعد إرسال الرد دون تأخير العميل.
   - الشرح المفصل:
-    [engineering-learning/LEARNING_NOTES.md](engineering-learning/LEARNING_NOTES.md)
+    [programming/notes/LEARNING_NOTES.md](programming/notes/LEARNING_NOTES.md)
 
 - تصنيف الإسناد:
 ```text
@@ -647,7 +643,7 @@ In-Memory Rate Limiting & Sliding Window Cleanup
   - المشكلة: استهلاك موارد الخادم وهجمات إغراق الطلبات وتضخم الذاكرة مع الوقت.
   - الحل: بناء محدد طلبات بالنافذة المنزلقة مع تنظيف دوري وحفظ الحالة في المتغير العام.
   - الشرح المفصل:
-    [engineering-learning/LEARNING_NOTES.md](engineering-learning/LEARNING_NOTES.md)
+    [programming/notes/LEARNING_NOTES.md](programming/notes/LEARNING_NOTES.md)
 
 - تصنيف الإسناد:
 ```text
@@ -660,7 +656,7 @@ Honeypot Security & Bot Trap
   - المشكلة: البوتات والرسائل المزعجة في استمارات التواصل.
   - الحل: حقل مخفي يملأه البوت آلياً فيتم إسقاط طلبه بصمت دون إزعاج المستخدم الحقيقي.
   - الشرح المفصل:
-    [engineering-learning/LEARNING_NOTES.md](engineering-learning/LEARNING_NOTES.md)
+    [programming/notes/LEARNING_NOTES.md](programming/notes/LEARNING_NOTES.md)
 
 ### ب. مبادئ التصميم وأنماط البرمجيات
 - تصنيف الإسناد:
@@ -676,7 +672,7 @@ Single Responsibility Principle (SRP)
 Controller -> Service -> Repository -> Validator
 ```
   - ملف الحل:
-    [engineering-learning/daily-challenges/solutions/solution-2026-09-10-srp-user-service.ts](engineering-learning/daily-challenges/solutions/solution-2026-09-10-srp-user-service.ts)
+    [programming/daily-challenges/solutions/solution-2026-09-10-srp-user-service.ts](programming/daily-challenges/solutions/solution-2026-09-10-srp-user-service.ts)
 
 - تصنيف الإسناد:
 ```text
@@ -691,7 +687,7 @@ Open/Closed Principle (OCP)
 Strategy & Registry Pattern
 ```
   - ملف الحل:
-    [engineering-learning/daily-challenges/solutions/solution-2026-09-11-ocp-payment-gateway.ts](engineering-learning/daily-challenges/solutions/solution-2026-09-11-ocp-payment-gateway.ts)
+    [programming/daily-challenges/solutions/solution-2026-09-11-ocp-payment-gateway.ts](programming/daily-challenges/solutions/solution-2026-09-11-ocp-payment-gateway.ts)
 
 - تصنيف الإسناد:
 ```text
@@ -706,7 +702,7 @@ The Adapter Pattern & Anti-Corruption Layer
 Anti-Corruption Layer (ACL)
 ```
   - ملف الحل:
-    [engineering-learning/daily-challenges/my-solutions/solution-2026-09-17-decor-shipping-engine.ts](engineering-learning/daily-challenges/my-solutions/solution-2026-09-17-decor-shipping-engine.ts)
+    [programming/daily-challenges/my-solutions/solution-2026-09-17-decor-shipping-engine.ts](programming/daily-challenges/my-solutions/solution-2026-09-17-decor-shipping-engine.ts)
 
 - تصنيف الإسناد:
 ```text
@@ -721,7 +717,7 @@ The Observer Pattern & Type-Safe EventBus with Fault Isolation
 Fault Isolation
 ```
   - ملف الحل:
-    [engineering-learning/daily-challenges/my-solutions/solution-2026-09-18-observer-event-bus.ts](engineering-learning/daily-challenges/my-solutions/solution-2026-09-18-observer-event-bus.ts)
+    [programming/daily-challenges/my-solutions/solution-2026-09-18-observer-event-bus.ts](programming/daily-challenges/my-solutions/solution-2026-09-18-observer-event-bus.ts)
 
 - تصنيف الإسناد:
 ```text
@@ -733,7 +729,7 @@ Liskov Substitution Principle (LSP)
 ```
   - المفهوم: الفئات الفرعية تستبدل الفئات الأصلية دون كسر العقد السلوكي أو رمي استثناءات غير متوقعة.
   - ملف الحل:
-    [engineering-learning/daily-challenges/solutions/solution-2026-09-13-lsp-refund-gateway.ts](engineering-learning/daily-challenges/solutions/solution-2026-09-13-lsp-refund-gateway.ts)
+    [programming/daily-challenges/solutions/solution-2026-09-13-lsp-refund-gateway.ts](programming/daily-challenges/solutions/solution-2026-09-13-lsp-refund-gateway.ts)
 
 - تصنيف الإسناد:
 ```text
@@ -748,7 +744,7 @@ Unified Order Fulfillment Engine
 Strategy + Adapter + Observer
 ```
   - ملف الحل:
-    [engineering-learning/daily-challenges/my-solutions/solution-2026-09-22-unified-order-fulfillment-engine.ts](engineering-learning/daily-challenges/my-solutions/solution-2026-09-22-unified-order-fulfillment-engine.ts)
+    [programming/daily-challenges/my-solutions/solution-2026-09-22-unified-order-fulfillment-engine.ts](programming/daily-challenges/my-solutions/solution-2026-09-22-unified-order-fulfillment-engine.ts)
 
 ---
 
@@ -779,7 +775,7 @@ Tier 2: AI-Audited
 ```
 - المفهوم: بناء حواضن ومنصات عزل محكمة لمنع تسريب العمليات المالية وحماية قواعد بيانات الإنتاج.
 - الشرح المفصل:
-  [engineering-learning/LEARNING_NOTES.md](engineering-learning/LEARNING_NOTES.md#12-test-harness-vs-test-case-isolated-execution-rigs--production-risk-elimination)
+  [programming/notes/LEARNING_NOTES.md](programming/notes/LEARNING_NOTES.md#12-test-harness-vs-test-case-isolated-execution-rigs--production-risk-elimination)
 
 ---
 

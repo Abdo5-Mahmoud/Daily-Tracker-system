@@ -1,11 +1,11 @@
 # Personal & Professional Context — Working Profile
 
 > 🧭 **الروابط المركزية (Vault Navigation Hub)**:
-> 🔗 [خريطة المحتوى الرئيسية (MOC)](MASTER_KNOWLEDGE_BASE.md) • [لوحة المتابعة والتقدم](PROGRESS_TRACKER.md) • [مهارة المنتور الهندسية](.agents/skills/abdo-personal-mentor/SKILL.md) • [المفاهيم الهندسية](engineering-learning/LEARNING_NOTES.md) • [خطة المتجر وأمازون](local-business-store/STORE_GROWTH_PLAN.md)
+> 🔗 [خريطة المحتوى الرئيسية](MASTER_KNOWLEDGE_BASE.md) • [لوحة المتابعة والتقدم](PROGRESS_TRACKER.md) • [مهارة المنتور الهندسية](blue-agent/skills/abdo-personal-mentor/SKILL.md) • [المفاهيم الهندسية](programming/notes/LEARNING_NOTES.md) • [خطة المتجر وأمازون](store/STORE_GROWTH_PLAN.md)
 
 > Purpose: a candid working-context document for AI assistants. This is not a résumé and not a flattering biography.
 > Scope: only information currently known from conversations/context. Unknown or uncertain facts are explicitly marked rather than invented.
-> Last compiled: 2026-09-03
+> Last compiled: 2026-12-02
 
 ---
 
@@ -81,10 +81,10 @@ The user specifically wants final code-review/performance-audit findings and the
 
 The user is interested in prompt efficiency and reducing unnecessary context/tool usage. Project documentation should carry durable context; task prompts should focus on the current task rather than repeating the whole project.
 
-Multi-Agent Operations Matrix:
-- **Supreme Orchestrator**: Antigravity IDE (Gemini 3.8 Engine) leads architectural planning, task micro-slicing, and code reviews.
+Multi-Agent Operations Matrix (Hybrid v2.1 — see `blue-agent/config/MODELS_REGISTRY.md`):
+- **Supreme Orchestrator**: Antigravity IDE leads architectural planning, task micro-slicing, and code reviews (`google/gemini-2.0-flash` for whole-repo scanning).
 - **Triage & Decision Consulting**: `opencode/jev-1.13-free` (zero-cost, deterministic, 64k context) for fast task classification and second opinions.
-- **Specialized Free Execution Pool**: `openrouter/qwen/qwen3.8-27b:free` (heavy TS/React coding), `openrouter/nvidia/nemotron-3-ultra-550b:free` (deep audit & edge cases), `google/gemini-2.5-flash` (rapid whole-repo scanning), and `codex` (quick terminal inline patches).
+- **Specialized Free Execution Pool**: `openrouter/poolside/laguna-s-2.1:free` / `openrouter/qwen/qwen-2.5-coder-32b-instruct:free` (TS/React coding), `openrouter/nvidia/nemotron-3.5-lightning:free` (1M context synthesis), `openrouter/nvidia/nemotron-3-ultra-550b:free` (deep audit & edge cases), `mistral/codestral-2501` (TDD & refactoring), and `groq/llama-3.3-70b-versatile` (sub-second lint/verification).
 
 ---
 

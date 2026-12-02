@@ -38,8 +38,8 @@
 ### Mandatory Challenge-to-Notes Sync:
 - **Never Stop at Code**: Solving a challenge is only Step 1.
 - Every completed challenge MUST immediately be synthesized into:
-  1. A structured Concept Card in `engineering-learning/LEARNING_NOTES.md` (Intuition for 10yo, Production Reality & Code snippet, 3-Step Reality Check).
-  2. The Table of Contents in `LEARNING_NOTES.md`.
+  1. A structured Concept Card in `programming/notes/LEARNING_NOTES.md` (Intuition for 10yo, Production Reality & Code snippet, 3-Step Reality Check).
+  2. The Table of Contents in `programming/notes/LEARNING_NOTES.md`.
   3. The index under Section 1 in `MASTER_KNOWLEDGE_BASE.md`.
 
 ---

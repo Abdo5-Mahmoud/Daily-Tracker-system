@@ -1,0 +1,5 @@
+{
+  "name": "notion",
+  "version": "2.0.0",
+  "description": "Official Notion MCP bridge loading workspace .env credentials"
+}
