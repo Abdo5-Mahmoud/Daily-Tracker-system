@@ -76,6 +76,69 @@ class TestAdsCsvAnalyzer(unittest.TestCase):
         self.assertIn("vase", [t["search_term"] for t in report["waste_candidates"]])
         self.assertTrue(report["nlp_mismatch_detected"], "Should detect Arabic queries landing in Loose-match while English landed in Close-match")
 
+    def test_parses_dec_02_amazon_egypt_csv_with_currency_suffix_headers_and_zero_clicks(self):
+        from ads_csv_analyzer import analyze_ads_csv_content
+
+        csv_text = (
+            "\ufeffمصطلح البحث لدى العميل,الكلمات الرئيسية,مرات الظهور,النقرات,معدل النقر للوصول (CTR),"
+            "إجمالي التكلفة (EGP),التكلفة لكل نقرة (CPC) (EGP),المشتريات,المبيعات (EGP),ACOS,"
+            "عائد الإنفاق على الإعلانات (ROAS),معدل الشراء من النقرات\n"
+            "table decor,close-match,0,0,0,1.15,0,0,0,0,0,0\n"
+            "vase,close-match,0,0,0,9.61,0,0,0,0,0,0\n"
+            "فازات ورد,loose-match,0,0,0,12.16,0,0,0,0,0,0\n"
+            "فازة,loose-match,0,0,0,4.07,0,0,0,0,0,0\n"
+            "ورد صناعي كانه طبيعي مع فازه,loose-match,0,0,0,1.15,0,0,0,0,0,0\n"
+        )
+        report = analyze_ads_csv_content(csv_text)
+        self.assertEqual(report["total_terms"], 5)
+        self.assertAlmostEqual(report["total_spend"], 28.14, places=2)
+        waste_terms = [t["search_term"] for t in report["waste_candidates"]]
+        self.assertIn("vase", waste_terms)
+        self.assertIn("فازات ورد", waste_terms)
+        self.assertNotIn("table decor", waste_terms)
+        self.assertTrue(report["nlp_mismatch_detected"])
+
+    def test_saves_search_terms_to_sqlite_db(self):
+        import sqlite3
+        from ads_csv_analyzer import analyze_ads_csv_content, save_search_terms_to_db
+
+        csv_text = (
+            "مصطلح البحث لدى العميل,الكلمات الرئيسية,مرات الظهور,النقرات,إجمالي التكلفة (EGP),المشتريات,المبيعات (EGP)\n"
+            "vase,close-match,0,0,9.61,0,0\n"
+            "فازات ورد,loose-match,0,0,12.16,0,0\n"
+        )
+        report = analyze_ads_csv_content(csv_text)
+        with tempfile.TemporaryDirectory() as tmp:
+            db_file = Path(tmp) / "test_market.db"
+            conn = sqlite3.connect(db_file)
+            conn.execute(
+                """
+                CREATE TABLE ppc_search_terms (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    campaign_name TEXT,
+                    targeting_group TEXT,
+                    search_term TEXT NOT NULL,
+                    impressions INTEGER DEFAULT 0,
+                    clicks INTEGER DEFAULT 0,
+                    spend_egp REAL DEFAULT 0.0,
+                    sales_egp REAL DEFAULT 0.0,
+                    orders_count INTEGER DEFAULT 0,
+                    captured_at TEXT NOT NULL
+                )
+                """
+            )
+            conn.commit()
+            conn.close()
+
+            inserted_1 = save_search_terms_to_db(report, str(db_file), "SP_FloraHome_Lilium_HeroAuto", "2026-12-02")
+            inserted_2 = save_search_terms_to_db(report, str(db_file), "SP_FloraHome_Lilium_HeroAuto", "2026-12-02")
+            self.assertEqual(inserted_1, 2)
+            self.assertEqual(inserted_2, 0)
+            conn = sqlite3.connect(db_file)
+            count = conn.execute("SELECT COUNT(*) FROM ppc_search_terms").fetchone()[0]
+            conn.close()
+            self.assertEqual(count, 2)
+
 
 class TestWorkspaceMcpUpgrades(unittest.TestCase):
     def test_market_summary_warns_loudly_on_stale_october_data(self):

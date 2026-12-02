@@ -830,11 +830,16 @@ Open Task Debt (Verify Next):
   * Order #408-1823755-1428326 (Nader): Request a Review sent Dec 02.
   * Coupon v3 (12% off -> 227.92 EGP effective | ~57.14 EGP net): SUBMITTED cleanly.
 
+- Negatives & DB Sync (02:00 PM Dec 02):
+  * Campaign Negatives (SP_FloraHome_Lilium_HeroAuto): "vase" added at row #17 (1:56 PM); MUST verify Negative Exact vs Negative Phrase!
+  * Search Terms CSV (local-business-store/Sponsored_Products_SearchTerm_Dec_2_2026.csv): exported (28.14 EGP, 5 rows) & ingested into amazon_market.db (ppc_search_terms: 5 rows).
+
 Open Task Debt (Next):
-1. [URGENT STOP-BLEED] Add "vase" as Negative Exact inside HeroAuto (AG_Lilium_Auto_Main -> Negative Targeting) TODAY — stop the 9.61 EGP drain!
+1. [VERIFY IMMEDIATELY] Confirm `vase` in `HeroAuto` Negative Targeting was added as Negative Exact (NOT Negative Phrase) so multi-word queries like "flower vase" stay unblocked.
 2. [COUPON SWAP] Deactivate old 5% coupon ONLY once new 12% coupon flips to Running (avoid 17% stacking!).
 3. [STOP-LOSS RULE] Watch Arabic plural vase+rose spend under 12% coupon: already at 12.16 EGP (~8 clicks); pause/negate if it hits 18-20 EGP (~12-13 clicks) with 0 orders.
 4. [MEDIA & PARENT] Clean var3 Photoroom (#FFFFFF) + off-peak Color Parent rebuild + verify ManualExact ToS at 25% (not 100%).
+5. [CLEAN REPORT] Next week pull Campaign Manager -> Reports -> Search Term Report (includes real Impressions & Clicks, unlike UI table Export which zeros both).
 ```
 
 ---

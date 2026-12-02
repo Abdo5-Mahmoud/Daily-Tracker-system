@@ -8,6 +8,8 @@ winners for Manual Exact promotion, zero-order click waste, and Arabic/English N
 import csv
 import io
 import re
+import sqlite3
+from datetime import datetime, timezone
 from pathlib import Path
 
 ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫،", "0123456789.,")
@@ -79,12 +81,21 @@ def parse_number(raw: str) -> float:
 
 
 def _build_col_map(fieldnames: list) -> dict:
+    # Exact header match first, then strip parenthetical currency/unit suffixes like '(EGP)' uniformly.
     normalized_fields = {f.strip(): f for f in fieldnames if f}
+    stripped_fields = {
+        re.sub(r"\s*\([^)]*\)\s*$", "", f).strip(): f
+        for f in fieldnames
+        if f
+    }
     mapping = {}
     for canonical, candidates in HEADER_ALIASES.items():
         for alias in candidates:
             if alias in normalized_fields:
                 mapping[canonical] = normalized_fields[alias]
+                break
+            if alias in stripped_fields:
+                mapping[canonical] = stripped_fields[alias]
                 break
     return mapping
 
@@ -143,7 +154,8 @@ def analyze_ads_csv_content(csv_text: str) -> dict:
         status = "MONITOR"
         if orders >= 1 or sales > 0:
             status = "WINNER_PROMOTE_EXACT"
-        elif clicks >= 3 and orders == 0:
+        # UI table CSV exports zero out clicks while keeping exact spend; threshold 4.5 EGP (~3 clicks).
+        elif orders == 0 and (clicks >= 3 or spend >= 4.5):
             status = "HIGH_COST_WASTE_CANDIDATE"
 
         has_arabic = bool(ARABIC_CHAR_RE.search(search_term))
@@ -227,3 +239,63 @@ def format_ads_report(report: dict) -> str:
             lines.append(f"  - {c['search_term']} ({c['targeting']}) | Clicks: {c['clicks']} | Spend: {c['spend']} EGP (0 orders attributed)")
     lines.append("=" * 75)
     return "\n".join(lines)
+
+
+def save_search_terms_to_db(
+    report: dict,
+    db_path: str,
+    campaign_name: str = "SP_FloraHome_Lilium_HeroAuto",
+    captured_at: str = None,
+) -> int:
+    """Persists analyzed PPC search terms into ppc_search_terms idempotently for (campaign, term, date)."""
+    ts = captured_at or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS ppc_search_terms (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                campaign_name TEXT,
+                targeting_group TEXT,
+                search_term TEXT NOT NULL,
+                impressions INTEGER DEFAULT 0,
+                clicks INTEGER DEFAULT 0,
+                spend_egp REAL DEFAULT 0.0,
+                sales_egp REAL DEFAULT 0.0,
+                orders_count INTEGER DEFAULT 0,
+                captured_at TEXT NOT NULL
+            )
+            """
+        )
+        inserted = 0
+        for t in report.get("terms", []):
+            exists = conn.execute(
+                "SELECT 1 FROM ppc_search_terms WHERE campaign_name = ? AND search_term = ? AND captured_at = ? LIMIT 1",
+                (campaign_name, t["search_term"], ts),
+            ).fetchone()
+            if exists:
+                continue
+            conn.execute(
+                """
+                INSERT INTO ppc_search_terms (
+                    campaign_name, targeting_group, search_term,
+                    impressions, clicks, spend_egp, sales_egp, orders_count, captured_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    campaign_name,
+                    t.get("targeting", ""),
+                    t["search_term"],
+                    int(t.get("impressions", 0)),
+                    int(t.get("clicks", 0)),
+                    float(t.get("spend", 0.0)),
+                    float(t.get("sales", 0.0)),
+                    int(t.get("orders", 0)),
+                    ts,
+                ),
+            )
+            inserted += 1
+        conn.commit()
+        return inserted
+    finally:
+        conn.close()
