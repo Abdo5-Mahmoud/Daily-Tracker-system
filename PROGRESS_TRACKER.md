@@ -837,7 +837,7 @@ Open Task Debt (Verify Next):
 
 Open Task Debt (Next):
 1. [UPGRADE SEED NEGATIVES] Leave row #17 "vase" untouched (Negative Exact). Move wrong-material/context stems (glass, wood, pottery, crystal, grass, balcony, garden) from Negative Exact -> Negative Phrase when editing HeroAuto negatives cleanly.
-2. [COUPON SWAP] Deactivate old 5% coupon ONLY once new 12% coupon flips to Running (avoid 17% stacking!).
+2. [COUPON OVERLAP RULE] Check Seller Central Coupons after 6h (~7:45 PM): Amazon suppresses overlapping standard coupons (does not stack 5%+12%), so pause old 5% immediately if 12% shows Suppressed or to clear validation cleanly.
 3. [STOP-LOSS RULE] Watch Arabic plural vase+rose spend under 12% coupon: already at 12.16 EGP (~8 clicks); pause/negate if it hits 18-20 EGP (~12-13 clicks) with 0 orders.
 4. [MEDIA & PARENT] Clean var3 Photoroom (#FFFFFF) + off-peak Color Parent rebuild + verify ManualExact ToS at 25% (not 100%).
 5. [CLEAN REPORT] Next week pull Campaign Manager -> Reports -> Search Term Report (includes real Impressions & Clicks, unlike UI table Export which zeros both).
