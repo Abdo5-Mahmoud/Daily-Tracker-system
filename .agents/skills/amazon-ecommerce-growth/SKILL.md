@@ -63,6 +63,18 @@ Typical Observed Routing:
    `Effective Max CPC = Group Base Bid x (1 + Top of Search Modifier %)`
 4. **Phase 2 Manual Exact Graduation**: Promote converting or high-CTR terms to a separate `Manual Exact` campaign after confirming `>= 1 order` (`ACoS <= 25%`) without destabilizing a winning Auto campaign.
 5. **Attribution Lag Awareness**: Sales inside Seller Central Ads Console lag `48-72 hours` behind `Manage Orders` (and Installments orders can wait until delivery). Always cross-check `Orders` + `Search Terms` before declaring `0` conversions.
+6. **Arabic Ads UI Negative Match Mapping**: In Amazon Egypt Seller Central's Arabic popup, `"Negative Exact"` is localized literally without the word "Exact", while `"Negative Phrase"` keeps "Phrase":
+   - Negative Exact (`blocks exact word + plurals only`, e.g., `"vase"`):
+
+```text
+مطابقة سلبية
+```
+
+   - Negative Phrase (`blocks any search containing the sequence`, e.g., incompatible materials like glass/wood/pottery):
+
+```text
+عبارة سلبية
+```
 
 ---
 
