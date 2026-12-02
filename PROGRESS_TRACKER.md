@@ -815,19 +815,26 @@ Open Task Debt (Verify Next):
 - **لقطة البيانات والديون المرحلة**:
 
 ```text
-2026-12-02 Snapshot & Open Debt:
-- HeroAuto Lifetime (01:15 PM Dec 02): 3,314 Impr | 19 Clicks | 28.14 EGP | 0.57% CTR | 1.48 avg CPC
-  * Loose-match (1.50 EGP) = 1,036 Impr | 17.38 EGP (100% of Search spend: Rest CTR 0.81%, +5 new clicks!)
-  * Close-match (1.40 EGP) = 2,278 Impr | 10.76 EGP (100% of Product-Page spend: 8 clicks, +1.37 EGP new)
+2026-12-02 Full Reconciliation (01:49 PM EET):
+- HeroAuto Lifetime (11:01 AM - Dec 02): 3,314 Impr | 19 Clicks | 28.14 EGP | 0.57% CTR | 1.48 avg CPC
+  * Exact Search Terms Breakdown (28.14 EGP = 100% accounted!):
+    - Arabic plural vase+rose (Loose-match): 3.57 -> 12.16 EGP (+8.59 EGP = ALL 5 new Search clicks!)
+    - Generic "vase" (Close-match)          : 6.49 ->  9.61 EGP (+3.12 EGP = STILL bleeding on Product Pages!)
+    - Arabic general vase (Loose-match)     : 4.07 EGP (unchanged)
+    - "table decor" (Close-match)           : 1.15 EGP (unchanged)
+    - Arabic long-tail rose+vase (Loose)    : 1.15 EGP (unchanged)
 - ManualExact (01:36 PM Dec 02): 51 Impr total (12 Rest of Search @ +15%, 39 Product Pages @ 0%) -> 0 clicks so far.
 - FBA Stock Check (Dec 02): 15 buyable (6 Diamond, 5 Bubble, 4 Fluted) + 2 shipped + 2 FC Transfer = 19 total.
-- Coupon v3 Pending Submit/Live: 12% off (227.92 EGP effective | ~57.14 EGP net), Dec 2 - Jan 1, 300 EGP cap.
+- Reviews & Coupons (01:49 PM Dec 02):
+  * Order #403-3518493-8301929 (Damietta): Request a Review sent Nov 28.
+  * Order #408-1823755-1428326 (Nader): Request a Review sent Dec 02.
+  * Coupon v3 (12% off -> 227.92 EGP effective | ~57.14 EGP net): SUBMITTED cleanly.
 
-Open Task Debt (Priority Next):
-1. [CRITICAL] HeroAuto -> Search Terms filtered to Dec 02 (or Export CSV) to inspect the missing 11.71 EGP spend (6 clicks since Nov 29) & negate any waste.
-2. [COUPON SWAP] Confirm 12% coupon submitted & deactivate 5% coupon ONLY once 12% status reads Running.
-3. [REVIEW #2] Trigger "Request a Review" on Order #408-1823755-1428326 (Nov 25 -> inside 5-30d window).
-4. [MEDIA & PARENT] Clean var3 Photoroom (#FFFFFF) + off-peak Color Parent rebuild + verify ManualExact ToS lowered from 100% -> 25% if still unverified!
+Open Task Debt (Next):
+1. [URGENT STOP-BLEED] Add "vase" as Negative Exact inside HeroAuto (AG_Lilium_Auto_Main -> Negative Targeting) TODAY — stop the 9.61 EGP drain!
+2. [COUPON SWAP] Deactivate old 5% coupon ONLY once new 12% coupon flips to Running (avoid 17% stacking!).
+3. [STOP-LOSS RULE] Watch Arabic plural vase+rose spend under 12% coupon: already at 12.16 EGP (~8 clicks); pause/negate if it hits 18-20 EGP (~12-13 clicks) with 0 orders.
+4. [MEDIA & PARENT] Clean var3 Photoroom (#FFFFFF) + off-peak Color Parent rebuild + verify ManualExact ToS at 25% (not 100%).
 ```
 
 ---
