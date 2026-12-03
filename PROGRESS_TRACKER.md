@@ -282,6 +282,37 @@ Open Task Debt (Next):
 
 ---
 
+### 🗓️ اليوم: الخميس 2026-12-03 (تفعيل قسيمة الخصم، تعديل أسعار الكلمات، وتدقيق صافي الرسوم الحقيقي)
+
+- **التنفيذ والتدقيق المباشر**:
+  - ✅ التحقق الحي من تشغيل خادم أدوات المتجر المحدث بالاثنتي عشرة أداة، وربط نوشن وفيرسل بنجاح، واجتياز كافة فحوص مساحة العمل.
+  - ✅ فحص تقرير تحليلات الأرباح وكشف حساب المدفوعات وتأكيد تسوية رسوم الشحن الداخلي للمستودع وفك احتياطي الحساب بالكامل.
+  - ✅ إلغاء القسيمة القديمة وتفعيل قسيمة الخصم بنسبة اثني عشر في المئة بحالة قيد التشغيل على الأصناف الثلاثة.
+  - ✅ تعديل أسعار الكلمات في الحملتين لمعالجة هيمنة الكلمات العامة ورفع الكلمات التي كانت دون الحد الأدنى للمزاد.
+  - ✅ فحص جودة الصور الرئيسية الثلاث وتأكيد نجاح اثنتين وبقاء خلفية شكل الألماس رمادية غير مطابقة.
+
+- **ملخص الأرقام وديون التنفيذ المرحلة**:
+
+```text
+2026-12-03 Morning Audit (11:08 AM EET):
+- Payments & SKU Economics CSV (11/03 - 12/02):
+  * Actual Amazon fees per unit: 62.32 EGP (Col 15 fulfillment: 23.94 EGP), leaving 196.14 EGP payout before ads!
+  * Organic net profit after Landed COGS (87.98 EGP), before ads & reserve: ~108.16 EGP/unit.
+  * ATS inbound (-130.42 EGP) settled; Account Reserve = 0.00 EGP; Open Net Proceeds = +232.89 EGP.
+  * Ad spend scrubbed by invalid-click filter: 28.14 -> 26.96 EGP display (26.36 pre-VAT / 30.05 billed; 18 clicks total).
+- Today Dec 3 (up to 10:49 AM): 61 Impr, 0 Clicks, 0.00 EGP spend today.
+- Coupon v3 ("Save 12% on lily vase"): ACTIVE ("قيد التشغيل", Dec 3-31, 300.00 EGP budget, 3 ASINs) after deleting 5% coupon.
+
+Open Task Debt (Next):
+1. [HOLD 24-48H] Do NOT micro-tweak PPC bids for 24-48h; verify ManualExact ToS (50-60%) & HeroAuto rows 1-16 Negative Phrase ("عبارة سلبية").
+2. [IMAGE #1 PRIORITY] Isolate var3 (B0HNFC2MDD) hero_white_isolated.jpg to pure #FFFFFF (White Border Score >= 0.80) and upload.
+3. [INVOICES & BADGE] Confirm green 12% coupon badge renders on amazon.eg/dp/B0HNFC2MDD + clear "Invoice Missing" ("تحميل الفاتورة") on Orders #1 and #2.
+4. [BUSINESS REPORTS] Pull Seller Central -> Reports -> Business Reports -> Detail Page Sales and Traffic (Sessions & Unit Session %) before judging listing CVR.
+5. [SCALE & DIRECT STORE] Prepare Batch #2 restock/packaging (30-50 units before 15 buyable FBA units stock out) + complete store/online-store staging checklist.
+```
+
+---
+
 ## 📊 لوحة حالة المشاريع (Projects Health)
 
 | المشروع | الـ Stack | الحالة الحالية | الخطوة التالية |
